@@ -1,289 +1,148 @@
 {
-  "total_races": 24,
-  "elapsed_seconds": 60.9,
+  "total_races": 8,
+  "elapsed_seconds": 44.64,
   "racecard_summary": [
     {
       "race_no": 1,
       "url": "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=1",
       "meta": {
-        "distance": "1400",
-        "course": "沙田",
+        "distance": "1800",
+        "course": "跑馬地",
         "class_name": "讓賽",
-        "track_feature": "\"C\" 賽道",
-        "race_time": "12:45"
+        "track_feature": "\"A\" 賽道",
+        "race_time": ""
       },
-      "runner_count": 14
+      "runner_count": 12
     }
   ],
   "overseas_debug": [
     {
       "simulcast": "S1",
-      "found": true,
-      "probe_2026/11/29": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-11-28/S1/1",
-      "matched_date": "2026/11/28",
-      "source_mode": "bet",
-      "first_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-28/S1/1",
-      "total_extracted": 3
+      "found": false,
+      "probe_2026/12/02": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-02/HV/1",
+      "probe_2026/12/01": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-02/HV/9",
+      "probe_2026/12/03": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-02/HV/9"
     },
     {
       "simulcast": "S2",
-      "found": true,
-      "probe_2026/11/29": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-11-28/S1/1",
-      "matched_date": "2026/11/28",
-      "source_mode": "bet",
-      "first_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-28/S2/1",
-      "total_extracted": 9
+      "found": false,
+      "probe_2026/12/02": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-02/HV/1",
+      "probe_2026/12/01": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-02/HV/9",
+      "probe_2026/12/03": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-02/HV/9"
     },
     {
       "simulcast": "S3",
-      "found": true,
-      "matched_date": "2026/11/29",
-      "source_mode": "bet",
-      "first_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-29/S3/1",
-      "total_extracted": 1
+      "found": false,
+      "probe_2026/12/02": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-02/HV/1",
+      "probe_2026/12/01": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-02/HV/9",
+      "probe_2026/12/03": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-02/HV/9"
     },
     {
       "simulcast": "S4",
       "found": false,
-      "probe_2026/11/29": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-11-28/S1/1",
-      "probe_2026/11/28": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-11-28/S1/1",
-      "probe_2026/11/30": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-11-28/S1/1"
+      "probe_2026/12/02": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-02/HV/1",
+      "probe_2026/12/01": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-02/HV/9",
+      "probe_2026/12/03": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-02/HV/9"
     }
   ],
   "odds_diagnostics": [
     {
       "race_label": "第1場",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-29/ST/1",
+      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-02/HV/1",
       "graphql_count": 10,
-      "matched_odds_count": 0,
-      "sample_odds": {}
+      "matched_odds_count": 12,
+      "sample_odds": {
+        "1": 8.4,
+        "2": 76.0,
+        "3": 11.0,
+        "4": 9.8,
+        "5": 12.0
+      }
     },
     {
       "race_label": "第2場",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-29/ST/2",
+      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-02/HV/2",
       "graphql_count": 10,
-      "matched_odds_count": 0,
-      "sample_odds": {}
+      "matched_odds_count": 12,
+      "sample_odds": {
+        "1": 49.0,
+        "2": 29.0,
+        "3": 36.0,
+        "4": 10.0,
+        "5": 18.0
+      }
     },
     {
       "race_label": "第3場",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-29/ST/3",
+      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-02/HV/3",
       "graphql_count": 8,
-      "matched_odds_count": 0,
-      "sample_odds": {}
+      "matched_odds_count": 11,
+      "sample_odds": {
+        "1": 2.3,
+        "2": 33.0,
+        "3": 18.0,
+        "4": 6.1,
+        "5": 5.2
+      }
     },
     {
       "race_label": "第4場",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-29/ST/4",
-      "graphql_count": 10,
+      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-02/HV/4",
+      "graphql_count": 9,
       "matched_odds_count": 0,
       "sample_odds": {}
     },
     {
       "race_label": "第5場",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-29/ST/5",
+      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-02/HV/5",
       "graphql_count": 10,
-      "matched_odds_count": 0,
-      "sample_odds": {}
+      "matched_odds_count": 12,
+      "sample_odds": {
+        "1": 8.1,
+        "2": 14.0,
+        "3": 2.7,
+        "4": 22.0,
+        "5": 89.0
+      }
     },
     {
       "race_label": "第6場",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-29/ST/6",
+      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-02/HV/6",
       "graphql_count": 10,
-      "matched_odds_count": 0,
-      "sample_odds": {}
+      "matched_odds_count": 12,
+      "sample_odds": {
+        "1": 17.0,
+        "2": 50.0,
+        "3": 25.0,
+        "4": 11.0,
+        "5": 25.0
+      }
     },
     {
       "race_label": "第7場",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-29/ST/7",
+      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-02/HV/7",
       "graphql_count": 10,
-      "matched_odds_count": 0,
-      "sample_odds": {}
+      "matched_odds_count": 12,
+      "sample_odds": {
+        "1": 3.2,
+        "2": 20.0,
+        "3": 5.9,
+        "4": 16.0,
+        "5": 7.6
+      }
     },
     {
       "race_label": "第8場",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-29/ST/8",
+      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-02/HV/8",
       "graphql_count": 10,
-      "matched_odds_count": 0,
-      "sample_odds": {}
-    },
-    {
-      "race_label": "第9場",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-29/ST/9",
-      "graphql_count": 10,
-      "matched_odds_count": 0,
-      "sample_odds": {}
-    },
-    {
-      "race_label": "第10場",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-29/ST/10",
-      "graphql_count": 5,
-      "matched_odds_count": 0,
-      "sample_odds": {}
-    },
-    {
-      "race_label": "第11場",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-29/ST/11",
-      "graphql_count": 10,
-      "matched_odds_count": 0,
-      "sample_odds": {}
-    },
-    {
-      "race_label": "S1-1",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-28/S1/1",
-      "graphql_count": 5,
-      "matched_odds_count": 0,
-      "sample_odds": {}
-    },
-    {
-      "race_label": "S1-2",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-28/S1/2",
-      "graphql_count": 10,
-      "matched_odds_count": 16,
-      "sample_odds": {
-        "1": 2.9,
-        "2": 3.7,
-        "3": 24.0,
-        "4": 23.0,
-        "5": 13.0
-      }
-    },
-    {
-      "race_label": "S1-3",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-28/S1/3",
-      "graphql_count": 10,
-      "matched_odds_count": 16,
-      "sample_odds": {
-        "1": 14.0,
-        "2": 10.0,
-        "3": 22.0,
-        "4": 4.4,
-        "5": 32.0
-      }
-    },
-    {
-      "race_label": "S2-1",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-28/S2/1",
-      "graphql_count": 10,
-      "matched_odds_count": 13,
+      "matched_odds_count": 12,
       "sample_odds": {
         "1": 6.2,
-        "2": 8.7,
-        "3": 23.0,
-        "4": 3.2,
-        "5": 18.0
+        "2": 8.3,
+        "3": 6.9,
+        "4": 4.5,
+        "5": 19.0
       }
-    },
-    {
-      "race_label": "S2-2",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-28/S2/2",
-      "graphql_count": 10,
-      "matched_odds_count": 18,
-      "sample_odds": {
-        "1": 39.0,
-        "2": 40.0,
-        "3": 37.0,
-        "4": 4.9,
-        "5": 21.0
-      }
-    },
-    {
-      "race_label": "S2-3",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-28/S2/3",
-      "graphql_count": 10,
-      "matched_odds_count": 11,
-      "sample_odds": {
-        "1": 5.4,
-        "2": 34.0,
-        "3": 5.7,
-        "4": 20.0,
-        "5": 17.0
-      }
-    },
-    {
-      "race_label": "S2-4",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-28/S2/4",
-      "graphql_count": 10,
-      "matched_odds_count": 13,
-      "sample_odds": {
-        "1": 6.6,
-        "2": 25.0,
-        "4": 34.0,
-        "5": 31.0,
-        "6": 13.0
-      }
-    },
-    {
-      "race_label": "S2-5",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-28/S2/5",
-      "graphql_count": 10,
-      "matched_odds_count": 20,
-      "sample_odds": {
-        "1": 16.0,
-        "2": 25.0,
-        "3": 13.0,
-        "4": 22.0,
-        "5": 22.0
-      }
-    },
-    {
-      "race_label": "S2-6",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-28/S2/6",
-      "graphql_count": 10,
-      "matched_odds_count": 11,
-      "sample_odds": {
-        "1": 12.0,
-        "2": 9.5,
-        "3": 3.5,
-        "4": 9.1,
-        "7": 8.7
-      }
-    },
-    {
-      "race_label": "S2-7",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-28/S2/7",
-      "graphql_count": 10,
-      "matched_odds_count": 19,
-      "sample_odds": {
-        "1": 28.0,
-        "2": 4.3,
-        "4": 5.7,
-        "5": 19.0,
-        "6": 16.0
-      }
-    },
-    {
-      "race_label": "S2-8",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-28/S2/8",
-      "graphql_count": 10,
-      "matched_odds_count": 8,
-      "sample_odds": {
-        "1": 2.6,
-        "4": 8.4,
-        "5": 5.2,
-        "6": 8.0,
-        "7": 6.8
-      }
-    },
-    {
-      "race_label": "S2-9",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-28/S2/9",
-      "graphql_count": 10,
-      "matched_odds_count": 14,
-      "sample_odds": {
-        "1": 6.9,
-        "2": 9.9,
-        "3": 19.0,
-        "4": 7.9,
-        "5": 8.2
-      }
-    },
-    {
-      "race_label": "S3-1",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-11-29/S3/1",
-      "graphql_count": 4,
-      "matched_odds_count": 0,
-      "sample_odds": {}
     }
   ]
 }
