@@ -187,8 +187,9 @@ def parse_combined_horse_jt(text: str) -> tuple[str, str, str]:
   return horse_only, "N/A", "N/A"
 
 
-def classify_body_weight_status(body_weight: int | str, bw_diff_str: str = "") -> str:
-  """根據排位體重與加減幅度計算體重狀態。"""
+def classify_body_weight_status(
+    body_weight: int | str, bw_diff_str: str = ""
+) -> str:
   if not isinstance(body_weight, int):
     return "待公佈"
   diff_val = safe_int(bw_diff_str, 0)
@@ -197,7 +198,7 @@ def classify_body_weight_status(body_weight: int | str, bw_diff_str: str = "") -
   if body_weight >= 1220:
     return "身材魁梧"
   if body_weight <= 1015:
-    return "輕巧靈活"
+    return "體型偏瘦"
   return "黃金標準"
 
 
@@ -237,6 +238,96 @@ def infer_running_style(
   if d_val <= 10:
     return "居中順走"
   return "後上"
+
+
+def compute_pure_horse_index(
+    runner: dict[str, Any], distance_str: str = "1400"
+) -> float:
+  """計算純基本面『指數(HI)』（0-100），完全不考慮獨贏賠率。"""
+  score = 60.0
+
+  # 1. 近績表現（最多最近 6 次）
+  recent_str = str(runner.get("recent_runs") or "")
+  runs = [
+      int(x)
+      for x in re.findall(r"\b\d+\b", recent_str.replace("/", " "))
+      if 1 <= int(x) <= 16
+  ]
+  if runs:
+    weights = [0.35, 0.25, 0.18, 0.10, 0.07, 0.05][: len(runs)]
+    w_sum = sum(weights)
+    perf_pts = 0.0
+    for pos, w in zip(runs, weights):
+      if pos == 1:
+        pts = 18.0
+      elif pos == 2:
+        pts = 13.0
+      elif pos == 3:
+        pts = 9.0
+      elif pos == 4:
+        pts = 5.0
+      elif pos <= 6:
+        pts = 1.0
+      else:
+        pts = -4.0
+      perf_pts += pts * (w / w_sum)
+    score += perf_pts
+
+  # 2. 檔位與途程影響
+  draw = safe_int(runner.get("draw"), 7)
+  dist = safe_int(distance_str, 1400)
+  if draw <= 3:
+    score += 3.5 if dist <= 1650 else 2.5
+  elif draw <= 6:
+    score += 1.5
+  elif draw >= 11:
+    score -= 3.0 if dist <= 1200 else 1.8
+
+  # 3. 負磅與評分性價比
+  weight_lbs = safe_float(runner.get("weight_lbs"), 125.0) or 125.0
+  score += (126.0 - weight_lbs) * 0.25
+
+  rating = safe_float(runner.get("rating"), 60.0) or 60.0
+  score += (rating - 60.0) * 0.08
+
+  # 4. 排位體重與狀態穩定度
+  bw_status = str(runner.get("bw_status") or "")
+  if bw_status == "黃金標準":
+    score += 1.5
+  elif bw_status in {"大幅波動", "明顯減磅"}:
+    score -= 2.0
+
+  # 5. 騎練加成
+  top_jockeys = {
+      "潘頓",
+      "莫雷拉",
+      "麥道朗",
+      "布宜學",
+      "莫雅",
+      "李慕華",
+      "巴米高",
+      "何澤堯",
+      "田泰安",
+      "艾道拿",
+  }
+  top_trainers = {
+      "蔡約翰",
+      "方嘉柏",
+      "羅富全",
+      "伍鵬志",
+      "告東尼",
+      "呂健威",
+      "沈集成",
+      "大衛希斯",
+      "姚本輝",
+      "廖康銘",
+  }
+  if str(runner.get("jockey") or "") in top_jockeys:
+    score += 2.5
+  if str(runner.get("trainer") or "") in top_trainers:
+    score += 1.5
+
+  return round(max(35.0, min(95.0, score)), 1)
 
 
 async def configure_fast_context(context: BrowserContext) -> None:
@@ -292,6 +383,27 @@ async def detect_meeting_params(page: Page) -> tuple[str, str]:
       course = "ST"
 
   return race_date, course
+
+
+async def detect_total_local_races(page: Page) -> int:
+  """從排位表頂部場次導航列偵測當日總場次（例如 9 場或 10 場）。"""
+  max_no = await page.evaluate("""
+    () => {
+      let maxFound = 0;
+      const links = Array.from(document.querySelectorAll("a[href*='RaceNo='], a[href*='raceno=']"));
+      links.forEach(a => {
+        const m = (a.getAttribute("href") || "").match(/RaceNo=(\\d{1,2})/i);
+        if (m) {
+          const n = parseInt(m[1], 10);
+          if (n >= 1 && n <= 12 && n > maxFound) maxFound = n;
+        }
+      });
+      return maxFound;
+    }
+  """)
+  if isinstance(max_no, int) and 5 <= max_no <= 12:
+    return max_no
+  return int(os.getenv("HKJC_MAX_RACES", "11"))
 
 
 def extract_overseas_meta_from_text(
@@ -350,7 +462,6 @@ def extract_race_meta(
   if simulcast_code:
     return extract_overseas_meta_from_text(full_text, simulcast_code, race_no)
 
-  # 偵測頁面上實際顯示的是第幾場（避免 racing.hkjc.com 自動跳去未跑場次時張冠李戴）
   m_actual = re.search(r"第\s*(\d{1,2})\s*場\s*[-–—]", full_text[:1500])
   if not m_actual:
     m_actual = re.search(r"第\s*(\d{1,2})\s*場", full_text[:1200])
@@ -415,7 +526,6 @@ async def parse_runners_from_dom(
     race_no: int = 1,
     simulcast_code: str = "",
 ) -> tuple[list[dict[str, Any]], dict[str, Any], dict[str, Any]]:
-  # 展開 colspan / rowspan，避免雙層合併表頭令欄位索引錯位
   eval_result = await page.evaluate("""
     () => {
       const title = document.title || "";
@@ -473,7 +583,6 @@ async def parse_runners_from_dom(
       joined = " ".join(row)
       if ("馬名" in joined) and ("檔位" in joined) and ("負磅" in joined):
         header_idx = r_idx
-        # 結合上下兩層表頭文字（如有）以精準辨識「加減」子欄
         prev_row = rows[r_idx - 1] if r_idx > 0 else []
         for c_idx, col_name in enumerate(row):
           top_name = prev_row[c_idx] if c_idx < len(prev_row) else ""
@@ -492,7 +601,7 @@ async def parse_runners_from_dom(
             col_map.setdefault("draw", c_idx)
           elif "評分" in full_col and ("加減" in full_col or "+/-" in full_col):
             col_map.setdefault("rating_diff", c_idx)
-          elif "評分" in clean_col:
+          elif "評分" in clean_col or "Rtg" in clean_col:
             col_map.setdefault("rating", c_idx)
           elif "體重" in full_col and ("加減" in full_col or "+/-" in full_col):
             col_map.setdefault("bw_diff", c_idx)
@@ -559,18 +668,33 @@ async def parse_runners_from_dom(
       if not (1 <= draw <= 24):
         draw = 7
 
-      fallback_rating = (
-          estimate_overseas_rating(horse_no, weight_lbs, draw)
-          if simulcast_code
-          else 60.0
-      )
-      rating = (
-          safe_float(row[col_map["rating"]], fallback_rating)
-          if "rating" in col_map
-          else fallback_rating
-      )
-      if rating is None or not (10.0 <= rating <= 150.0):
-        rating = fallback_rating
+      # 精準擷取「現時評分」：先讀 rating 欄位，若表頭漏對則自動從同列合理數值推斷
+      rating: float | None = None
+      if "rating" in col_map:
+        cand_r = safe_float(row[col_map["rating"]], None)
+        if cand_r is not None and 10.0 <= cand_r <= 150.0:
+          rating = cand_r
+      if rating is None and not simulcast_code:
+        used_cols = {
+            col_map[k]
+            for k in ("no", "draw", "weight", "body_weight")
+            if k in col_map
+        }
+        for c_i, cell_v in enumerate(row):
+          if c_i in used_cols:
+            continue
+          if re.fullmatch(r"\d{2,3}", cell_v.strip()):
+            num_v = int(cell_v.strip())
+            if 15 <= num_v <= 140 and num_v != int(round(weight_lbs)):
+              rating = float(num_v)
+              break
+
+      if rating is None:
+        rating = (
+            estimate_overseas_rating(horse_no, weight_lbs, draw)
+            if simulcast_code
+            else 60.0
+        )
 
       rating_display = (
           f"{rating:.1f}"
@@ -618,8 +742,10 @@ async def parse_runners_from_dom(
       recent_runs = "N/A"
       if "recent_runs" in col_map:
         cand_runs = row[col_map["recent_runs"]].strip()
-        # 驗證確實是近績字串（例如 3/2/4/1/2/3 或 11），避免誤抓旁欄數字
-        if re.fullmatch(r"(?:\d{1,2}|[A-Za-z]{1,3})(?:/(?:\d{1,2}|[A-Za-z]{1,3})){0,7}", cand_runs):
+        if re.fullmatch(
+            r"(?:\d{1,2}|[A-Za-z]{1,3})(?:/(?:\d{1,2}|[A-Za-z]{1,3})){0,7}",
+            cand_runs,
+        ):
           recent_runs = cand_runs
       if recent_runs == "N/A":
         for cell_val in row:
@@ -635,8 +761,7 @@ async def parse_runners_from_dom(
           recent_runs, draw, meta.get("distance", "1400")
       )
 
-      seen_nos.add(horse_no)
-      runners.append({
+      runner_obj: dict[str, Any] = {
           "no": horse_no,
           "name": horse_name,
           "draw": draw,
@@ -652,7 +777,13 @@ async def parse_runners_from_dom(
           "bw_display": bw_display,
           "bw_status": bw_status,
           "win_odds": None,
-      })
+      }
+      runner_obj["horse_index"] = compute_pure_horse_index(
+          runner_obj, meta.get("distance", "1400")
+      )
+
+      seen_nos.add(horse_no)
+      runners.append(runner_obj)
 
     if len(runners) >= 4:
       break
@@ -899,7 +1030,6 @@ async def fetch_race_via_bet_page(
         "() => document.body ? document.body.innerText : ''"
     )
 
-    # 若要求海外轉播 (S1~S4) 但頁面顯示沙田/跑馬地本地賽，代表當日並無該海外場次
     if race_type == "overseas" and any(
         loc_kw in full_text[:800] for loc_kw in ("跑馬地", "沙田")
     ):
@@ -1016,6 +1146,7 @@ async def fetch_race_via_bet_page(
     r["running_style"] = infer_running_style(
         r["recent_runs"], r["draw"], meta.get("distance", "1600")
     )
+    r["horse_index"] = compute_pure_horse_index(r, meta.get("distance", "1600"))
     runners.append(r)
 
   race_label = f"第{r_no}場" if race_type == "local" else f"{v_upper}-{r_no}"
@@ -1273,7 +1404,6 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
   overseas_debug: list[dict[str, Any]] = []
   odds_diagnostics: list[dict[str, Any]] = []
 
-  max_local_races = int(os.getenv("HKJC_MAX_RACES", "11"))
   include_overseas = (
       os.getenv("HKJC_INCLUDE_OVERSEAS", "true").lower() == "true"
   )
@@ -1318,13 +1448,13 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
       await page.wait_for_selector("table", timeout=8000)
 
       race_date, course = await detect_meeting_params(page)
+      max_local_races = await detect_total_local_races(page)
       print(
-          f"[{elapsed()}] Detected meeting -> race_date={race_date}, local_course={course}"
+          f"[{elapsed()}] Detected meeting -> race_date={race_date}, local_course={course}, max_local_races={max_local_races}"
       )
 
       local_by_no: dict[int, dict[str, Any]] = {}
       seen_local_sigs: set[tuple[str, int]] = set()
-      consecutive_misses = 0
 
       for race_no in range(1, max_local_races + 1):
         target_url = build_local_url(
@@ -1338,7 +1468,7 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
           await page.goto(
               target_url, wait_until="domcontentloaded", timeout=20000
           )
-          await page.wait_for_timeout(850)
+          await page.wait_for_timeout(900)
           await page.wait_for_selector("table", timeout=6000)
 
           runners, meta, eval_info = await parse_runners_from_dom(
@@ -1347,7 +1477,6 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
         except Exception:
           runners = []
 
-        # 使用頁面上實際解析到的場次編號（避免 racing.hkjc.com 在 RaceNo=1 時預設顯示第4場而導致場次錯亂）
         actual_no = safe_int(meta.get("detected_race_no"), race_no)
         sig = (
             (runners[0]["name"], len(runners))
@@ -1357,7 +1486,7 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
 
         if runners and actual_no not in local_by_no and sig not in seen_local_sigs:
           seen_local_sigs.add(sig)
-          if actual_no == 1 or not debug_summary:
+          if not debug_summary:
             debug_summary.append({
                 "race_no": actual_no,
                 "url": eval_info.get("url"),
@@ -1383,32 +1512,21 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
               f"[{elapsed()}] [Local] {race_label} ({meta.get('race_status', 'UPCOMING')}): extracted {len(runners)} runners."
           )
 
-        # 若目標 race_no 仍未取到（例如 RaceNo=1 被重導向到第4場，或第9場未渲染），補抓該場
         if race_no not in local_by_no:
           bet_race, bet_info = await fetch_race_via_bet_page(
               context, race_date, course, race_no, race_type="local"
           )
-          if bet_race is None:
-            if "redirected_to_race_" in bet_info:
-              # 該場已跑畢並自動跳轉至下一場，標記為已跑畢後繼續掃描下一場
-              continue
-            consecutive_misses += 1
-            if consecutive_misses >= 2:
-              break
-            continue
-          bet_sig = (
-              bet_race["runners"][0]["name"],
-              len(bet_race["runners"]),
-          )
-          if bet_sig not in seen_local_sigs:
-            consecutive_misses = 0
-            seen_local_sigs.add(bet_sig)
-            local_by_no[race_no] = bet_race
-            print(
-                f"[{elapsed()}] [Local-Bet] {bet_race['race_label']} ({bet_race['race_status']}): extracted {len(bet_race['runners'])} runners."
+          if bet_race is not None:
+            bet_sig = (
+                bet_race["runners"][0]["name"],
+                len(bet_race["runners"]),
             )
-        else:
-          consecutive_misses = 0
+            if bet_sig not in seen_local_sigs:
+              seen_local_sigs.add(bet_sig)
+              local_by_no[race_no] = bet_race
+              print(
+                  f"[{elapsed()}] [Local-Bet] {bet_race['race_label']} ({bet_race['race_status']}): extracted {len(bet_race['runners'])} runners."
+              )
 
       for r_k in sorted(local_by_no.keys()):
         races.append(local_by_no[r_k])
@@ -1439,7 +1557,6 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
         ]
         group_results = await asyncio.gather(*group_tasks)
 
-        # 用所有本地賽馬匹簽名過濾，防止 bet.hkjc.com 將無海外賽的 S2-1 重導向回本地賽
         seen_all_sigs: set[tuple[str, int]] = set(seen_local_sigs)
         for g_races, g_diag in group_results:
           overseas_debug.append(g_diag)
@@ -1456,7 +1573,6 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
                 f"[{elapsed()}] [Overseas] {item['race_label']} ({item['race_date_used']}): extracted {len(item['runners'])} runners."
             )
 
-      # 僅對尚未跑畢（UPCOMING）的場次並發抓取實時獨贏賠率
       upcoming_races = [
           r_obj
           for r_obj in races
@@ -1505,7 +1621,6 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
             if r_obj.get("race_status", "UPCOMING") != "COMPLETED"
         ]
 
-      # 按賽事日期與開跑時間重新排序所有場次
       races.sort(key=build_race_datetime_key)
       for idx, r_obj in enumerate(races, start=1):
         r_obj["schedule_order"] = idx
