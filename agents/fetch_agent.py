@@ -440,20 +440,20 @@ async def parse_runners_from_dom(
             col_map["no"] = c_idx
           elif clean_col == "馬名":
             col_map["name"] = c_idx
-          elif clean_col in {"負磅", "實際負磅"}:
-            col_map["weight"] = c_idx
           elif "負磅" in clean_col and ("加減" in clean_col or "+/-" in clean_col):
             col_map["weight_diff"] = c_idx
+          elif "負磅" in clean_col:
+            col_map["weight"] = c_idx
           elif clean_col == "檔位":
             col_map["draw"] = c_idx
-          elif clean_col == "評分":
-            col_map["rating"] = c_idx
           elif "評分" in clean_col and ("加減" in clean_col or "+/-" in clean_col):
             col_map["rating_diff"] = c_idx
-          elif "排位體重" in clean_col or clean_col == "體重":
-            col_map["body_weight"] = c_idx
+          elif "評分" in clean_col:
+            col_map["rating"] = c_idx
           elif "體重" in clean_col and ("加減" in clean_col or "+/-" in clean_col):
             col_map["bw_diff"] = c_idx
+          elif "體重" in clean_col:
+            col_map["body_weight"] = c_idx
           elif clean_col == "騎師":
             col_map["jockey"] = c_idx
           elif clean_col == "練馬師":
@@ -539,7 +539,7 @@ async def parse_runners_from_dom(
       if "body_weight" in col_map:
         raw_bw_cell = row[col_map["body_weight"]].strip()
         bw_val = safe_float(raw_bw_cell, None)
-        if bw_val is not None and 850 <= bw_val <= 1400:
+        if bw_val is not None and 850 <= bw_val <= 1450:
           body_weight = int(round(bw_val))
           bw_diff = (
               row[col_map["bw_diff"]].strip()
@@ -550,10 +550,10 @@ async def parse_runners_from_dom(
             if not bw_diff.startswith(("+", "-")) and bw_diff.isdigit():
               bw_diff = f"+{bw_diff}"
             bw_display = f"{body_weight} ({bw_diff})"
+          elif "(" in raw_bw_cell:
+            bw_display = raw_bw_cell
           else:
-            bw_display = (
-                raw_bw_cell if "(" in raw_bw_cell else str(body_weight)
-            )
+            bw_display = f"{body_weight} (0)"
 
       jockey = (
           clean_person_name(row[col_map["jockey"]], parsed_jockey)
@@ -750,6 +750,14 @@ def extract_runners_from_bet_graphql(
             entry["rating_display"] = f"{int(round(r_flt))}"
             break
 
+      for bwk in ("bodyWeight", "horseWeight", "declaredWeight"):
+        if bwk in node and node[bwk] is not None:
+          bw_flt = safe_float(node[bwk], None)
+          if bw_flt is not None and 850.0 <= bw_flt <= 1450.0:
+            entry["body_weight"] = int(round(bw_flt))
+            entry["bw_display"] = f"{int(round(bw_flt))}"
+            break
+
       j_raw = (
           node.get("jockey") or node.get("jockeyNameCh") or node.get("jockeyName")
       )
@@ -816,7 +824,11 @@ async def fetch_race_via_bet_page(
     await page.wait_for_timeout(1300)
 
     final_url = page.url.upper()
-    if f"/{v_upper}/{r_no}" not in final_url or date_hyphen not in final_url:
+    # 僅在跳轉到「其他場次」（例如已開跑的第1場自動跳轉至第3場）時標記為 COMPLETED
+    m_landed = re.search(rf"/{v_upper}/(\d+)", final_url)
+    if m_landed and int(m_landed.group(1)) != r_no:
+      return None, f"redirected_to_race_{m_landed.group(1)}:{page.url}"
+    if date_hyphen not in final_url:
       return None, f"redirected:{page.url}"
 
     full_text = await page.evaluate(
@@ -1103,10 +1115,12 @@ async def fetch_win_odds_worker(
     runner_names: dict[int, str],
 ) -> tuple[str, dict[int, float], dict[str, Any], dict[str, str]]:
   date_hyphen = race_date.replace("/", "-")
-  odds_url = f"{BET_WP_BASE_URL}/{date_hyphen}/{venue_code}/{race_no}"
+  v_upper = venue_code.upper()
+  odds_url = f"{BET_WP_BASE_URL}/{date_hyphen}/{v_upper}/{race_no}"
   odds_map: dict[int, float] = {}
   graphql_hits: list[dict[str, Any]] = []
   meta_out: dict[str, str] = {}
+  redirected_completed = False
 
   async with sem:
     page = await context.new_page()
@@ -1122,45 +1136,55 @@ async def fetch_win_odds_worker(
     try:
       await page.goto(odds_url, wait_until="domcontentloaded", timeout=15000)
       await page.wait_for_timeout(900)
-      if graphql_hits and len(odds_map) < len(runner_names):
-        await page.wait_for_timeout(800)
 
-      if len(odds_map) < len(runner_names):
-        dom_rows = await page.evaluate("""
-          () => Array.from(document.querySelectorAll("tr, [role='row']")).map(r =>
-            r.innerText.replace(/\\s+/g, " ").trim()
-          ).filter(Boolean)
-        """)
-        for row_txt in dom_rows:
-          for h_no, h_name in runner_names.items():
-            if h_no in odds_map or not h_name or h_name not in row_txt:
-              continue
-            after_name = row_txt.split(h_name, 1)[1]
-            m = re.search(r"\b(\d{1,3}\.\d{1,2})\b", after_name)
-            if m:
-              val = safe_float(m.group(1), None)
-              if val is not None and 1.0 <= val <= 999.0:
-                odds_map[h_no] = val
+      # 若該場已跑畢，bet.hkjc.com 會自動跳轉至下一場未開跑場次；此時必須捨棄以免張冠李戴
+      final_url = page.url.upper()
+      m_landed = re.search(rf"/{v_upper}/(\d+)", final_url)
+      if m_landed and int(m_landed.group(1)) != race_no:
+        redirected_completed = True
+        odds_map.clear()
+        meta_out["race_status"] = "COMPLETED"
+      else:
+        if graphql_hits and len(odds_map) < len(runner_names):
+          await page.wait_for_timeout(800)
 
-      if not meta_out.get("race_time"):
-        page_txt = await page.evaluate(
-            "() => document.body ? document.body.innerText.slice(0, 1500) : ''"
-        )
-        t_dom = extract_race_start_time_from_text(page_txt, race_no=race_no)
-        if t_dom:
-          meta_out["race_time"] = t_dom
+        if len(odds_map) < len(runner_names):
+          dom_rows = await page.evaluate("""
+            () => Array.from(document.querySelectorAll("tr, [role='row']")).map(r =>
+              r.innerText.replace(/\\s+/g, " ").trim()
+            ).filter(Boolean)
+          """)
+          for row_txt in dom_rows:
+            for h_no, h_name in runner_names.items():
+              if h_no in odds_map or not h_name or h_name not in row_txt:
+                continue
+              after_name = row_txt.split(h_name, 1)[1]
+              m = re.search(r"\b(\d{1,3}\.\d{1,2})\b", after_name)
+              if m:
+                val = safe_float(m.group(1), None)
+                if val is not None and 1.0 <= val <= 999.0:
+                  odds_map[h_no] = val
+
+        if not meta_out.get("race_time"):
+          page_txt = await page.evaluate(
+              "() => document.body ? document.body.innerText.slice(0, 1500) : ''"
+          )
+          t_dom = extract_race_start_time_from_text(page_txt, race_no=race_no)
+          if t_dom:
+            meta_out["race_time"] = t_dom
     except Exception as exc:
       print(f"{race_label} odds fetch warning: {exc}")
     finally:
       page.remove_listener("response", on_resp)
       await page.close()
 
-  if len(odds_map) < 2:
+  if redirected_completed or len(odds_map) < 2:
     odds_map.clear()
 
   diag = {
       "race_label": race_label,
       "odds_url": odds_url,
+      "redirected_completed": redirected_completed,
       "graphql_count": len(graphql_hits),
       "matched_odds_count": len(odds_map),
       "sample_odds": dict(list(odds_map.items())[:5]),
@@ -1229,39 +1253,57 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
       )
 
       seen_local_sigs: set[tuple[str, int]] = set()
+      consecutive_misses = 0
+
       for race_no in range(1, max_local_races + 1):
         target_url = build_local_url(
             race_date=race_date, course=course, race_no=race_no
         )
-        if race_no > 1:
-          await page.goto(
-              target_url, wait_until="domcontentloaded", timeout=20000
+        runners: list[dict[str, Any]] = []
+        meta: dict[str, str] = {}
+        eval_info: dict[str, Any] = {}
+
+        try:
+          if race_no > 1:
+            await page.goto(
+                target_url, wait_until="domcontentloaded", timeout=20000
+            )
+            await page.wait_for_timeout(800)
+            await page.wait_for_selector("table", timeout=6000)
+
+          runners, meta, eval_info = await parse_runners_from_dom(
+              page, course, race_no=race_no
           )
-          await page.wait_for_timeout(800)
-          await page.wait_for_selector("table", timeout=6000)
+        except Exception:
+          runners = []
 
-        runners, meta, eval_info = await parse_runners_from_dom(
-            page, course, race_no=race_no
-        )
-
-        # 若 racing.hkjc.com SPA 快取重複顯示其他場次或未載入新表格，單場改由 bet.hkjc.com 補抓
         sig = (
             (runners[0]["name"], len(runners))
             if runners
             else ("", 0)
         )
         if not runners or sig in seen_local_sigs:
-          bet_race, _ = await fetch_race_via_bet_page(
+          bet_race, bet_info = await fetch_race_via_bet_page(
               context, race_date, course, race_no, race_type="local"
           )
           if bet_race is None:
-            break
+            # 若因為該場已跑畢而跳轉，繼續掃描下一場；若連第3場之後都沒有則結束
+            if "redirected_to_race_" in bet_info:
+              continue
+            consecutive_misses += 1
+            if consecutive_misses >= 2:
+              break
+            continue
           bet_sig = (
               bet_race["runners"][0]["name"],
               len(bet_race["runners"]),
           )
           if bet_sig in seen_local_sigs:
-            break
+            consecutive_misses += 1
+            if consecutive_misses >= 2:
+              break
+            continue
+          consecutive_misses = 0
           seen_local_sigs.add(bet_sig)
           races.append(bet_race)
           print(
@@ -1269,6 +1311,7 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
           )
           continue
 
+        consecutive_misses = 0
         seen_local_sigs.add(sig)
         if race_no == 1:
           debug_summary.append({
@@ -1372,6 +1415,8 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
           lbl = race_obj["race_label"]
           o_map = odds_by_label.get(lbl, {})
           m_out = meta_by_label.get(lbl, {})
+          if m_out.get("race_status") == "COMPLETED":
+            race_obj["race_status"] = "COMPLETED"
           if m_out.get("race_time") and not race_obj.get("race_time"):
             race_obj["race_time"] = m_out["race_time"]
           for r in race_obj["runners"]:
