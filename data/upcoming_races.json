@@ -2,7 +2,7 @@
   "race_date": "2026/12/09",
   "course_code": "HV",
   "source_url": "https://racing.hkjc.com/zh-hk/local/information/racecard?raceDate=2026/12/09&Racecourse=HV&RaceNo=1",
-  "fetched_at_hkt": "2026-12-09T19:46:50.442302+08:00",
+  "fetched_at_hkt": "2026-12-09T20:23:53.164247+08:00",
   "races": [
     {
       "race_type": "local",
@@ -23,8 +23,8 @@
           "draw": 7,
           "weight_lbs": 135.0,
           "weight_display": "135",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 40.0,
+          "rating_display": "40",
           "jockey": "艾道拿",
           "trainer": "鄭俊偉",
           "recent_runs": "2/3/10/8/5/6",
@@ -32,7 +32,8 @@
           "body_weight": 1055,
           "bw_display": "1055 (+3)",
           "bw_status": "黃金標準",
-          "win_odds": 3.3
+          "win_odds": 3.3,
+          "horse_index": 65.9
         },
         {
           "no": 2,
@@ -40,8 +41,8 @@
           "draw": 1,
           "weight_lbs": 135.0,
           "weight_display": "135",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 40.0,
+          "rating_display": "40",
           "jockey": "莫雷拉",
           "trainer": "方嘉柏",
           "recent_runs": "10/9/5/7/12/8",
@@ -49,7 +50,8 @@
           "body_weight": 1159,
           "bw_display": "1159 (+0)",
           "bw_status": "黃金標準",
-          "win_odds": 9.8
+          "win_odds": 9.8,
+          "horse_index": 62.0
         },
         {
           "no": 3,
@@ -57,8 +59,8 @@
           "draw": 9,
           "weight_lbs": 135.0,
           "weight_display": "135",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 40.0,
+          "rating_display": "40",
           "jockey": "麥道朗",
           "trainer": "沈集成",
           "recent_runs": "8/3/2/9/10/12",
@@ -66,7 +68,8 @@
           "body_weight": 1160,
           "bw_display": "1160 (+15)",
           "bw_status": "黃金標準",
-          "win_odds": 17.0
+          "win_odds": 17.0,
+          "horse_index": 64.0
         },
         {
           "no": 4,
@@ -74,8 +77,8 @@
           "draw": 8,
           "weight_lbs": 135.0,
           "weight_display": "135",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 40.0,
+          "rating_display": "40",
           "jockey": "巴度",
           "trainer": "廖康銘",
           "recent_runs": "3/4/7/5/9/5",
@@ -83,7 +86,8 @@
           "body_weight": 1194,
           "bw_display": "1194 (-1)",
           "bw_status": "黃金標準",
-          "win_odds": 6.9
+          "win_odds": 6.9,
+          "horse_index": 62.7
         },
         {
           "no": 5,
@@ -91,8 +95,8 @@
           "draw": 5,
           "weight_lbs": 132.0,
           "weight_display": "132",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 37.0,
+          "rating_display": "37",
           "jockey": "何澤堯",
           "trainer": "呂健威",
           "recent_runs": "10/3/3/7/11/9",
@@ -100,7 +104,8 @@
           "body_weight": 1225,
           "bw_display": "1225 (+4)",
           "bw_status": "身材魁梧",
-          "win_odds": 8.6
+          "win_odds": 8.6,
+          "horse_index": 63.8
         },
         {
           "no": 6,
@@ -108,8 +113,8 @@
           "draw": 11,
           "weight_lbs": 131.0,
           "weight_display": "131",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 36.0,
+          "rating_display": "36",
           "jockey": "麥文堅",
           "trainer": "黎昭昇",
           "recent_runs": "10/11/7/10/7/10",
@@ -117,7 +122,8 @@
           "body_weight": 1144,
           "bw_display": "1144 (+2)",
           "bw_status": "黃金標準",
-          "win_odds": 49.0
+          "win_odds": 49.0,
+          "horse_index": 51.3
         },
         {
           "no": 7,
@@ -125,8 +131,8 @@
           "draw": 4,
           "weight_lbs": 130.0,
           "weight_display": "130",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 35.0,
+          "rating_display": "35",
           "jockey": "黎應揚",
           "trainer": "伍鵬志",
           "recent_runs": "9/14/6/9/6/12",
@@ -134,7 +140,8 @@
           "body_weight": 1154,
           "bw_display": "1154 (-8)",
           "bw_status": "黃金標準",
-          "win_odds": 14.0
+          "win_odds": 14.0,
+          "horse_index": 58.8
         },
         {
           "no": 8,
@@ -142,16 +149,17 @@
           "draw": 3,
           "weight_lbs": 127.0,
           "weight_display": "127",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 32.0,
+          "rating_display": "32",
           "jockey": "周俊樂",
           "trainer": "葉楚航",
           "recent_runs": "13/8/6/6/6/7",
           "running_style": "後上",
           "body_weight": 968,
           "bw_display": "968 (-5)",
-          "bw_status": "輕巧靈活",
-          "win_odds": 33.0
+          "bw_status": "體型偏瘦",
+          "win_odds": 33.0,
+          "horse_index": 58.8
         },
         {
           "no": 9,
@@ -159,8 +167,8 @@
           "draw": 10,
           "weight_lbs": 126.0,
           "weight_display": "126",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 31.0,
+          "rating_display": "31",
           "jockey": "艾兆禮",
           "trainer": "告東尼",
           "recent_runs": "12/4/7/4/9/13",
@@ -168,7 +176,8 @@
           "body_weight": 1181,
           "bw_display": "1181 (+22)",
           "bw_status": "大幅波動",
-          "win_odds": 22.0
+          "win_odds": 22.0,
+          "horse_index": 56.3
         },
         {
           "no": 10,
@@ -176,8 +185,8 @@
           "draw": 6,
           "weight_lbs": 124.0,
           "weight_display": "124",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 29.0,
+          "rating_display": "29",
           "jockey": "奧爾民",
           "trainer": "徐雨石",
           "recent_runs": "9/10/8/8/7/7",
@@ -185,7 +194,8 @@
           "body_weight": 1067,
           "bw_display": "1067 (-9)",
           "bw_status": "黃金標準",
-          "win_odds": 22.0
+          "win_odds": 22.0,
+          "horse_index": 57.0
         },
         {
           "no": 11,
@@ -193,8 +203,8 @@
           "draw": 2,
           "weight_lbs": 123.0,
           "weight_display": "123",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 28.0,
+          "rating_display": "28",
           "jockey": "巴米高",
           "trainer": "蘇偉賢",
           "recent_runs": "7/3/3/12/5/3",
@@ -202,7 +212,8 @@
           "body_weight": 1107,
           "bw_display": "1107 (+7)",
           "bw_status": "黃金標準",
-          "win_odds": 4.5
+          "win_odds": 4.5,
+          "horse_index": 68.3
         },
         {
           "no": 12,
@@ -210,8 +221,8 @@
           "draw": 12,
           "weight_lbs": 118.0,
           "weight_display": "118",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 23.0,
+          "rating_display": "23",
           "jockey": "潘明輝",
           "trainer": "羅富全",
           "recent_runs": "4/7/7/9/6/4",
@@ -219,7 +230,8 @@
           "body_weight": 1100,
           "bw_display": "1100 (-2)",
           "bw_status": "黃金標準",
-          "win_odds": 18.0
+          "win_odds": 18.0,
+          "horse_index": 59.0
         }
       ],
       "schedule_order": 1,
@@ -253,7 +265,8 @@
           "body_weight": 1120,
           "bw_display": "1120 (+3)",
           "bw_status": "黃金標準",
-          "win_odds": 11.0
+          "win_odds": 11.0,
+          "horse_index": 59.8
         },
         {
           "no": 2,
@@ -270,7 +283,8 @@
           "body_weight": 1115,
           "bw_display": "1115 (+22)",
           "bw_status": "大幅波動",
-          "win_odds": 6.0
+          "win_odds": 6.0,
+          "horse_index": 66.0
         },
         {
           "no": 3,
@@ -278,8 +292,8 @@
           "draw": 12,
           "weight_lbs": 133.0,
           "weight_display": "133",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 58.0,
+          "rating_display": "58",
           "jockey": "紀仁安",
           "trainer": "徐雨石",
           "recent_runs": "7/5/9/2/8/6",
@@ -287,7 +301,8 @@
           "body_weight": 1264,
           "bw_display": "1264 (+1)",
           "bw_status": "身材魁梧",
-          "win_odds": 13.0
+          "win_odds": 13.0,
+          "horse_index": 55.5
         },
         {
           "no": 4,
@@ -295,8 +310,8 @@
           "draw": 11,
           "weight_lbs": 128.0,
           "weight_display": "128",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 53.0,
+          "rating_display": "53",
           "jockey": "霍宏聲",
           "trainer": "巫偉傑",
           "recent_runs": "1/10/6/6/14/14",
@@ -304,7 +319,8 @@
           "body_weight": 1203,
           "bw_display": "1203 (+5)",
           "bw_status": "黃金標準",
-          "win_odds": 11.0
+          "win_odds": 11.0,
+          "horse_index": 63.7
         },
         {
           "no": 5,
@@ -312,8 +328,8 @@
           "draw": 8,
           "weight_lbs": 127.0,
           "weight_display": "127",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 52.0,
+          "rating_display": "52",
           "jockey": "奧爾民",
           "trainer": "賀賢",
           "recent_runs": "9/11/14/12/12/2",
@@ -321,7 +337,8 @@
           "body_weight": 1092,
           "bw_display": "1092 (+3)",
           "bw_status": "黃金標準",
-          "win_odds": 19.0
+          "win_odds": 19.0,
+          "horse_index": 57.5
         },
         {
           "no": 6,
@@ -329,8 +346,8 @@
           "draw": 1,
           "weight_lbs": 127.0,
           "weight_display": "127",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 52.0,
+          "rating_display": "52",
           "jockey": "希威森",
           "trainer": "游達榮",
           "recent_runs": "11",
@@ -338,7 +355,8 @@
           "body_weight": 1176,
           "bw_display": "1176 (+19)",
           "bw_status": "黃金標準",
-          "win_odds": 48.0
+          "win_odds": 48.0,
+          "horse_index": 60.1
         },
         {
           "no": 7,
@@ -346,8 +364,8 @@
           "draw": 2,
           "weight_lbs": 125.0,
           "weight_display": "125",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 50.0,
+          "rating_display": "50",
           "jockey": "莫雷拉",
           "trainer": "方嘉柏",
           "recent_runs": "5/2/5/5/12/4",
@@ -355,7 +373,8 @@
           "body_weight": 1208,
           "bw_display": "1208 (+36)",
           "bw_status": "大幅波動",
-          "win_odds": 2.4
+          "win_odds": 2.4,
+          "horse_index": 68.8
         },
         {
           "no": 8,
@@ -363,8 +382,8 @@
           "draw": 3,
           "weight_lbs": 123.0,
           "weight_display": "123",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 48.0,
+          "rating_display": "48",
           "jockey": "楊明綸",
           "trainer": "鄭俊偉",
           "recent_runs": "4/1/2/3/5/3",
@@ -372,7 +391,8 @@
           "body_weight": 1137,
           "bw_display": "1137 (+3)",
           "bw_status": "黃金標準",
-          "win_odds": 9.3
+          "win_odds": 9.3,
+          "horse_index": 74.8
         },
         {
           "no": 9,
@@ -380,8 +400,8 @@
           "draw": 4,
           "weight_lbs": 123.0,
           "weight_display": "123",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 48.0,
+          "rating_display": "48",
           "jockey": "巴米高",
           "trainer": "黎昭昇",
           "recent_runs": "7/11/8/2",
@@ -389,7 +409,8 @@
           "body_weight": 1117,
           "bw_display": "1117 (-6)",
           "bw_status": "黃金標準",
-          "win_odds": 8.7
+          "win_odds": 8.7,
+          "horse_index": 63.2
         },
         {
           "no": 10,
@@ -397,8 +418,8 @@
           "draw": 9,
           "weight_lbs": 122.0,
           "weight_display": "122",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 47.0,
+          "rating_display": "47",
           "jockey": "班德禮",
           "trainer": "大衛希斯",
           "recent_runs": "10/7/11/1/6/9",
@@ -406,7 +427,8 @@
           "body_weight": 1169,
           "bw_display": "1169 (+1)",
           "bw_status": "黃金標準",
-          "win_odds": 47.0
+          "win_odds": 47.0,
+          "horse_index": 61.5
         },
         {
           "no": 11,
@@ -414,8 +436,8 @@
           "draw": 10,
           "weight_lbs": 121.0,
           "weight_display": "121",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 46.0,
+          "rating_display": "46",
           "jockey": "袁幸堯",
           "trainer": "伍鵬志",
           "recent_runs": "10/3/6/8/13/12",
@@ -423,7 +445,8 @@
           "body_weight": 1064,
           "bw_display": "1064 (-5)",
           "bw_status": "黃金標準",
-          "win_odds": 15.0
+          "win_odds": 15.0,
+          "horse_index": 63.3
         },
         {
           "no": 12,
@@ -431,8 +454,8 @@
           "draw": 5,
           "weight_lbs": 119.0,
           "weight_display": "119",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 44.0,
+          "rating_display": "44",
           "jockey": "杜苑欣",
           "trainer": "韋達",
           "recent_runs": "12/10/10/8/4",
@@ -440,7 +463,8 @@
           "body_weight": 1104,
           "bw_display": "1104 (+8)",
           "bw_status": "黃金標準",
-          "win_odds": 90.0
+          "win_odds": 90.0,
+          "horse_index": 60.1
         }
       ],
       "schedule_order": 2,
@@ -474,7 +498,8 @@
           "body_weight": 1041,
           "bw_display": "1041 (+9)",
           "bw_status": "黃金標準",
-          "win_odds": 6.4
+          "win_odds": 6.4,
+          "horse_index": 68.5
         },
         {
           "no": 2,
@@ -482,8 +507,8 @@
           "draw": 6,
           "weight_lbs": 131.0,
           "weight_display": "131",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 56.0,
+          "rating_display": "56",
           "jockey": "黎應揚",
           "trainer": "姚本輝",
           "recent_runs": "9/11/5/12/8/4",
@@ -491,7 +516,8 @@
           "body_weight": 1079,
           "bw_display": "1079 (+0)",
           "bw_status": "黃金標準",
-          "win_odds": 15.0
+          "win_odds": 15.0,
+          "horse_index": 60.3
         },
         {
           "no": 3,
@@ -499,8 +525,8 @@
           "draw": 10,
           "weight_lbs": 130.0,
           "weight_display": "130",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 55.0,
+          "rating_display": "55",
           "jockey": "麥文堅",
           "trainer": "大衛希斯",
           "recent_runs": "5/4/2/6/12/6",
@@ -508,7 +534,8 @@
           "body_weight": 1144,
           "bw_display": "1144 (+4)",
           "bw_status": "黃金標準",
-          "win_odds": 18.0
+          "win_odds": 18.0,
+          "horse_index": 65.4
         },
         {
           "no": 4,
@@ -516,8 +543,8 @@
           "draw": 1,
           "weight_lbs": 129.0,
           "weight_display": "129",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 54.0,
+          "rating_display": "54",
           "jockey": "紀仁安",
           "trainer": "韋達",
           "recent_runs": "14/7/7/8/9/1",
@@ -525,7 +552,8 @@
           "body_weight": 1196,
           "bw_display": "1196 (+5)",
           "bw_status": "黃金標準",
-          "win_odds": 16.0
+          "win_odds": 16.0,
+          "horse_index": 60.9
         },
         {
           "no": 5,
@@ -533,8 +561,8 @@
           "draw": 11,
           "weight_lbs": 129.0,
           "weight_display": "129",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 54.0,
+          "rating_display": "54",
           "jockey": "艾道拿",
           "trainer": "蔡約翰",
           "recent_runs": "8/7/6/7/4/1",
@@ -542,7 +570,8 @@
           "body_weight": 1089,
           "bw_display": "1089 (-10)",
           "bw_status": "黃金標準",
-          "win_odds": 74.0
+          "win_odds": 74.0,
+          "horse_index": 59.9
         },
         {
           "no": 6,
@@ -550,8 +579,8 @@
           "draw": 8,
           "weight_lbs": 129.0,
           "weight_display": "129",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 54.0,
+          "rating_display": "54",
           "jockey": "莫雷拉",
           "trainer": "方嘉柏",
           "recent_runs": "2/1/3/1/2/2",
@@ -559,7 +588,8 @@
           "body_weight": 1197,
           "bw_display": "1197 (-1)",
           "bw_status": "黃金標準",
-          "win_odds": 3.2
+          "win_odds": 3.2,
+          "horse_index": 78.3
         },
         {
           "no": 7,
@@ -567,8 +597,8 @@
           "draw": 9,
           "weight_lbs": 128.0,
           "weight_display": "128",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 53.0,
+          "rating_display": "53",
           "jockey": "袁幸堯",
           "trainer": "甘敏斯",
           "recent_runs": "8/9/2/5/4/13",
@@ -576,7 +606,8 @@
           "body_weight": 1059,
           "bw_display": "1059 (+6)",
           "bw_status": "黃金標準",
-          "win_odds": 26.0
+          "win_odds": 26.0,
+          "horse_index": 60.6
         },
         {
           "no": 8,
@@ -584,8 +615,8 @@
           "draw": 5,
           "weight_lbs": 127.0,
           "weight_display": "127",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 52.0,
+          "rating_display": "52",
           "jockey": "梁家俊",
           "trainer": "巫偉傑",
           "recent_runs": "11",
@@ -593,7 +624,8 @@
           "body_weight": 1081,
           "bw_display": "1081 (+10)",
           "bw_status": "黃金標準",
-          "win_odds": 81.0
+          "win_odds": 81.0,
+          "horse_index": 58.1
         },
         {
           "no": 9,
@@ -601,8 +633,8 @@
           "draw": 2,
           "weight_lbs": 131.0,
           "weight_display": "131",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 56.0,
+          "rating_display": "56",
           "jockey": "麥道朗",
           "trainer": "黎昭昇",
           "recent_runs": "2/5/2/4/2/3",
@@ -610,7 +642,8 @@
           "body_weight": 1194,
           "bw_display": "1194 (-11)",
           "bw_status": "黃金標準",
-          "win_odds": 2.5
+          "win_odds": 2.5,
+          "horse_index": 74.9
         },
         {
           "no": 10,
@@ -618,8 +651,8 @@
           "draw": 4,
           "weight_lbs": 118.0,
           "weight_display": "118",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 43.0,
+          "rating_display": "43",
           "jockey": "田泰安",
           "trainer": "桂福特",
           "recent_runs": "3/7/9/9/3/4",
@@ -627,7 +660,8 @@
           "body_weight": 1059,
           "bw_display": "1059 (+9)",
           "bw_status": "黃金標準",
-          "win_odds": 13.0
+          "win_odds": 13.0,
+          "horse_index": 68.0
         },
         {
           "no": 11,
@@ -635,8 +669,8 @@
           "draw": 7,
           "weight_lbs": 116.0,
           "weight_display": "116",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 41.0,
+          "rating_display": "41",
           "jockey": "楊明綸",
           "trainer": "蘇偉賢",
           "recent_runs": "7/4/7/10/14/13",
@@ -644,7 +678,8 @@
           "body_weight": 1065,
           "bw_display": "1065 (+10)",
           "bw_status": "黃金標準",
-          "win_odds": 47.0
+          "win_odds": 47.0,
+          "horse_index": 60.7
         },
         {
           "no": 12,
@@ -652,8 +687,8 @@
           "draw": 12,
           "weight_lbs": 116.0,
           "weight_display": "116",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 41.0,
+          "rating_display": "41",
           "jockey": "班德禮",
           "trainer": "羅富全",
           "recent_runs": "9/12/11/9/2/5",
@@ -661,7 +696,8 @@
           "body_weight": 1212,
           "bw_display": "1212 (+2)",
           "bw_status": "黃金標準",
-          "win_odds": 88.0
+          "win_odds": 88.0,
+          "horse_index": 58.4
         }
       ],
       "schedule_order": 3,
@@ -695,7 +731,8 @@
           "body_weight": 1142,
           "bw_display": "1142 (-9)",
           "bw_status": "黃金標準",
-          "win_odds": 4.2
+          "win_odds": 3.0,
+          "horse_index": 73.6
         },
         {
           "no": 2,
@@ -712,7 +749,8 @@
           "body_weight": 1048,
           "bw_display": "1048 (-5)",
           "bw_status": "黃金標準",
-          "win_odds": 8.0
+          "win_odds": 6.1,
+          "horse_index": 69.1
         },
         {
           "no": 3,
@@ -720,8 +758,8 @@
           "draw": 9,
           "weight_lbs": 134.0,
           "weight_display": "134",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 59.0,
+          "rating_display": "59",
           "jockey": "莫雅",
           "trainer": "伍鵬志",
           "recent_runs": "3/1/2/8/6/5",
@@ -729,7 +767,8 @@
           "body_weight": 1075,
           "bw_display": "1075 (+5)",
           "bw_status": "黃金標準",
-          "win_odds": 20.0
+          "win_odds": 32.0,
+          "horse_index": 73.1
         },
         {
           "no": 4,
@@ -737,8 +776,8 @@
           "draw": 1,
           "weight_lbs": 132.0,
           "weight_display": "132",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 57.0,
+          "rating_display": "57",
           "jockey": "李慕華",
           "trainer": "文家良",
           "recent_runs": "3/2/4/1/2/3",
@@ -746,7 +785,8 @@
           "body_weight": 1127,
           "bw_display": "1127 (+6)",
           "bw_status": "黃金標準",
-          "win_odds": 7.2
+          "win_odds": 6.4,
+          "horse_index": 76.2
         },
         {
           "no": 5,
@@ -754,8 +794,8 @@
           "draw": 12,
           "weight_lbs": 130.0,
           "weight_display": "130",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 55.0,
+          "rating_display": "55",
           "jockey": "潘頓",
           "trainer": "方嘉柏",
           "recent_runs": "5/10/1/9/12/8",
@@ -763,7 +803,8 @@
           "body_weight": 1106,
           "bw_display": "1106 (+11)",
           "bw_status": "黃金標準",
-          "win_odds": 18.0
+          "win_odds": 33.0,
+          "horse_index": 62.8
         },
         {
           "no": 6,
@@ -771,8 +812,8 @@
           "draw": 2,
           "weight_lbs": 128.0,
           "weight_display": "128",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 53.0,
+          "rating_display": "53",
           "jockey": "布宜學",
           "trainer": "伍鵬志",
           "recent_runs": "9/11/4/3/14/12",
@@ -780,7 +821,8 @@
           "body_weight": 1224,
           "bw_display": "1224 (-9)",
           "bw_status": "身材魁梧",
-          "win_odds": 17.0
+          "win_odds": 31.0,
+          "horse_index": 65.4
         },
         {
           "no": 7,
@@ -788,8 +830,8 @@
           "draw": 5,
           "weight_lbs": 127.0,
           "weight_display": "127",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 52.0,
+          "rating_display": "52",
           "jockey": "莫雷拉",
           "trainer": "蔡約翰",
           "recent_runs": "2/2/5/3/3/12",
@@ -797,7 +839,8 @@
           "body_weight": 1127,
           "bw_display": "1127 (+12)",
           "bw_status": "黃金標準",
-          "win_odds": 3.0
+          "win_odds": 4.3,
+          "horse_index": 75.4
         },
         {
           "no": 8,
@@ -805,8 +848,8 @@
           "draw": 11,
           "weight_lbs": 125.0,
           "weight_display": "125",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 50.0,
+          "rating_display": "50",
           "jockey": "麥道朗",
           "trainer": "羅富全",
           "recent_runs": "3/9/9/8/10/2",
@@ -814,7 +857,8 @@
           "body_weight": 1163,
           "bw_display": "1163 (-5)",
           "bw_status": "黃金標準",
-          "win_odds": 25.0
+          "win_odds": 10.0,
+          "horse_index": 63.4
         },
         {
           "no": 9,
@@ -822,8 +866,8 @@
           "draw": 7,
           "weight_lbs": 123.0,
           "weight_display": "123",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 48.0,
+          "rating_display": "48",
           "jockey": "巴米高",
           "trainer": "葉楚航",
           "recent_runs": "6/1/3/11/5/14",
@@ -831,7 +875,8 @@
           "body_weight": 1252,
           "bw_display": "1252 (-6)",
           "bw_status": "身材魁梧",
-          "win_odds": 21.0
+          "win_odds": 30.0,
+          "horse_index": 68.2
         },
         {
           "no": 10,
@@ -839,8 +884,8 @@
           "draw": 6,
           "weight_lbs": 121.0,
           "weight_display": "121",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 46.0,
+          "rating_display": "46",
           "jockey": "周俊樂",
           "trainer": "韋達",
           "recent_runs": "4/7/4/3/3/6",
@@ -848,7 +893,8 @@
           "body_weight": 1095,
           "bw_display": "1095 (+5)",
           "bw_status": "黃金標準",
-          "win_odds": 21.0
+          "win_odds": 29.0,
+          "horse_index": 66.4
         },
         {
           "no": 11,
@@ -856,8 +902,8 @@
           "draw": 10,
           "weight_lbs": 118.0,
           "weight_display": "118",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 43.0,
+          "rating_display": "43",
           "jockey": "奧璇璧",
           "trainer": "告東尼",
           "recent_runs": "1/6/6/7/11/11",
@@ -865,7 +911,8 @@
           "body_weight": 1234,
           "bw_display": "1234 (+6)",
           "bw_status": "身材魁梧",
-          "win_odds": 22.0
+          "win_odds": 23.0,
+          "horse_index": 68.0
         },
         {
           "no": 12,
@@ -873,8 +920,8 @@
           "draw": 8,
           "weight_lbs": 118.0,
           "weight_display": "118",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 43.0,
+          "rating_display": "43",
           "jockey": "金美琪",
           "trainer": "丁冠豪",
           "recent_runs": "1/4/11/6/2/6",
@@ -882,7 +929,8 @@
           "body_weight": 1171,
           "bw_display": "1171 (+8)",
           "bw_status": "黃金標準",
-          "win_odds": 27.0
+          "win_odds": 25.0,
+          "horse_index": 70.0
         }
       ],
       "schedule_order": 4,
@@ -916,7 +964,8 @@
           "body_weight": 1068,
           "bw_display": "1068 (-4)",
           "bw_status": "黃金標準",
-          "win_odds": 7.9
+          "win_odds": 9.6,
+          "horse_index": 67.8
         },
         {
           "no": 2,
@@ -924,8 +973,8 @@
           "draw": 4,
           "weight_lbs": 133.0,
           "weight_display": "133",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 58.0,
+          "rating_display": "58",
           "jockey": "周俊樂",
           "trainer": "方嘉柏",
           "recent_runs": "8/2/4/2/5/2",
@@ -933,7 +982,8 @@
           "body_weight": 1260,
           "bw_display": "1260 (-14)",
           "bw_status": "身材魁梧",
-          "win_odds": 11.0
+          "win_odds": 12.0,
+          "horse_index": 65.9
         },
         {
           "no": 3,
@@ -941,8 +991,8 @@
           "draw": 3,
           "weight_lbs": 132.0,
           "weight_display": "132",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 57.0,
+          "rating_display": "57",
           "jockey": "麥道朗",
           "trainer": "羅富全",
           "recent_runs": "10/1/3/4/3/1",
@@ -950,7 +1000,8 @@
           "body_weight": 1150,
           "bw_display": "1150 (-3)",
           "bw_status": "黃金標準",
-          "win_odds": 13.0
+          "win_odds": 14.0,
+          "horse_index": 74.0
         },
         {
           "no": 4,
@@ -958,8 +1009,8 @@
           "draw": 9,
           "weight_lbs": 131.0,
           "weight_display": "131",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 56.0,
+          "rating_display": "56",
           "jockey": "李慕華",
           "trainer": "方嘉柏",
           "recent_runs": "1/4/4/7/11/2",
@@ -967,7 +1018,8 @@
           "body_weight": 1027,
           "bw_display": "1027 (+16)",
           "bw_status": "黃金標準",
-          "win_odds": 8.6
+          "win_odds": 10.0,
+          "horse_index": 72.4
         },
         {
           "no": 5,
@@ -975,8 +1027,8 @@
           "draw": 8,
           "weight_lbs": 127.0,
           "weight_display": "127",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 52.0,
+          "rating_display": "52",
           "jockey": "莫雷拉",
           "trainer": "大衛希斯",
           "recent_runs": "7/7/4/1/7/6",
@@ -984,7 +1036,8 @@
           "body_weight": 1091,
           "bw_display": "1091 (+8)",
           "bw_status": "黃金標準",
-          "win_odds": 12.0
+          "win_odds": 12.0,
+          "horse_index": 64.7
         },
         {
           "no": 6,
@@ -992,8 +1045,8 @@
           "draw": 6,
           "weight_lbs": 127.0,
           "weight_display": "127",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 52.0,
+          "rating_display": "52",
           "jockey": "莫雅",
           "trainer": "大衛希斯",
           "recent_runs": "4/3/6/1/6/6",
@@ -1001,7 +1054,8 @@
           "body_weight": 1130,
           "bw_display": "1130 (+3)",
           "bw_status": "黃金標準",
-          "win_odds": 9.5
+          "win_odds": 11.0,
+          "horse_index": 72.2
         },
         {
           "no": 7,
@@ -1009,8 +1063,8 @@
           "draw": 11,
           "weight_lbs": 127.0,
           "weight_display": "127",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 52.0,
+          "rating_display": "52",
           "jockey": "布宜學",
           "trainer": "韋達",
           "recent_runs": "1/1/5/4/8/8",
@@ -1018,7 +1072,8 @@
           "body_weight": 1080,
           "bw_display": "1080 (+2)",
           "bw_status": "黃金標準",
-          "win_odds": 18.0
+          "win_odds": 20.0,
+          "horse_index": 72.3
         },
         {
           "no": 8,
@@ -1026,8 +1081,8 @@
           "draw": 12,
           "weight_lbs": 126.0,
           "weight_display": "126",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 51.0,
+          "rating_display": "51",
           "jockey": "麥文堅",
           "trainer": "鄭俊偉",
           "recent_runs": "2/6/2/3/4/5",
@@ -1035,7 +1090,8 @@
           "body_weight": 1100,
           "bw_display": "1100 (+18)",
           "bw_status": "黃金標準",
-          "win_odds": 7.2
+          "win_odds": 7.0,
+          "horse_index": 67.4
         },
         {
           "no": 9,
@@ -1043,8 +1099,8 @@
           "draw": 1,
           "weight_lbs": 126.0,
           "weight_display": "126",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 51.0,
+          "rating_display": "51",
           "jockey": "巴米高",
           "trainer": "伍鵬志",
           "recent_runs": "2/2/2/4/5/1",
@@ -1052,7 +1108,8 @@
           "body_weight": 1213,
           "bw_display": "1213 (-15)",
           "bw_status": "黃金標準",
-          "win_odds": 4.6
+          "win_odds": 3.0,
+          "horse_index": 79.9
         },
         {
           "no": 10,
@@ -1060,8 +1117,8 @@
           "draw": 10,
           "weight_lbs": 126.0,
           "weight_display": "126",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 51.0,
+          "rating_display": "51",
           "jockey": "潘頓",
           "trainer": "告東尼",
           "recent_runs": "1/12/1/6/3/7",
@@ -1069,7 +1126,8 @@
           "body_weight": 1115,
           "bw_display": "1115 (+13)",
           "bw_status": "黃金標準",
-          "win_odds": 13.0
+          "win_odds": 17.0,
+          "horse_index": 73.8
         },
         {
           "no": 11,
@@ -1077,8 +1135,8 @@
           "draw": 7,
           "weight_lbs": 120.0,
           "weight_display": "120",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 45.0,
+          "rating_display": "45",
           "jockey": "奧璇璧",
           "trainer": "賀賢",
           "recent_runs": "3/13/10/12/1/6",
@@ -1086,7 +1144,8 @@
           "body_weight": 1042,
           "bw_display": "1042 (+4)",
           "bw_status": "黃金標準",
-          "win_odds": 20.0
+          "win_odds": 27.0,
+          "horse_index": 64.1
         },
         {
           "no": 12,
@@ -1094,8 +1153,8 @@
           "draw": 2,
           "weight_lbs": 119.0,
           "weight_display": "119",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 44.0,
+          "rating_display": "44",
           "jockey": "金美琪",
           "trainer": "游達榮",
           "recent_runs": "2/4/1/9/5/7",
@@ -1103,7 +1162,8 @@
           "body_weight": 1124,
           "bw_display": "1124 (-18)",
           "bw_status": "黃金標準",
-          "win_odds": 11.0
+          "win_odds": 13.0,
+          "horse_index": 74.0
         }
       ],
       "schedule_order": 5,
@@ -1128,8 +1188,8 @@
           "draw": 6,
           "weight_lbs": 132.0,
           "weight_display": "132",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 55.0,
+          "rating_display": "55",
           "jockey": "袁幸堯",
           "trainer": "黎昭昇",
           "recent_runs": "2/8/5/12/6/5",
@@ -1137,7 +1197,8 @@
           "body_weight": 1204,
           "bw_display": "1204 (-14)",
           "bw_status": "黃金標準",
-          "win_odds": 8.1
+          "win_odds": 8.4,
+          "horse_index": 64.6
         },
         {
           "no": 2,
@@ -1145,8 +1206,8 @@
           "draw": 4,
           "weight_lbs": 130.0,
           "weight_display": "130",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 53.0,
+          "rating_display": "53",
           "jockey": "潘頓",
           "trainer": "廖康銘",
           "recent_runs": "7/2/2/4/2/12",
@@ -1154,7 +1215,8 @@
           "body_weight": 1093,
           "bw_display": "1093 (+2)",
           "bw_status": "黃金標準",
-          "win_odds": 4.5
+          "win_odds": 4.6,
+          "horse_index": 70.8
         },
         {
           "no": 3,
@@ -1162,8 +1224,8 @@
           "draw": 5,
           "weight_lbs": 130.0,
           "weight_display": "130",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 53.0,
+          "rating_display": "53",
           "jockey": "田泰安",
           "trainer": "蔡約翰",
           "recent_runs": "7/7/8/5/3/3",
@@ -1171,7 +1233,8 @@
           "body_weight": 1180,
           "bw_display": "1180 (-4)",
           "bw_status": "黃金標準",
-          "win_odds": 11.0
+          "win_odds": 12.0,
+          "horse_index": 63.5
         },
         {
           "no": 4,
@@ -1179,8 +1242,8 @@
           "draw": 7,
           "weight_lbs": 130.0,
           "weight_display": "130",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 53.0,
+          "rating_display": "53",
           "jockey": "周俊樂",
           "trainer": "沈集成",
           "recent_runs": "4/4/5/1/4/5",
@@ -1188,7 +1251,8 @@
           "body_weight": 1063,
           "bw_display": "1063 (-9)",
           "bw_status": "黃金標準",
-          "win_odds": 8.6
+          "win_odds": 8.8,
+          "horse_index": 66.8
         },
         {
           "no": 5,
@@ -1196,8 +1260,8 @@
           "draw": 11,
           "weight_lbs": 128.0,
           "weight_display": "128",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 51.0,
+          "rating_display": "51",
           "jockey": "艾兆禮",
           "trainer": "羅富全",
           "recent_runs": "5/12/12/2/2/7",
@@ -1205,7 +1269,8 @@
           "body_weight": 1212,
           "bw_display": "1212 (-1)",
           "bw_status": "黃金標準",
-          "win_odds": 26.0
+          "win_odds": 27.0,
+          "horse_index": 59.4
         },
         {
           "no": 6,
@@ -1213,8 +1278,8 @@
           "draw": 3,
           "weight_lbs": 128.0,
           "weight_display": "128",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 51.0,
+          "rating_display": "51",
           "jockey": "莫雷拉",
           "trainer": "方嘉柏",
           "recent_runs": "13",
@@ -1222,7 +1287,8 @@
           "body_weight": 1049,
           "bw_display": "1049 (-7)",
           "bw_status": "黃金標準",
-          "win_odds": 5.8
+          "win_odds": 5.0,
+          "horse_index": 63.8
         },
         {
           "no": 7,
@@ -1230,8 +1296,8 @@
           "draw": 12,
           "weight_lbs": 124.0,
           "weight_display": "124",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 47.0,
+          "rating_display": "47",
           "jockey": "霍宏聲",
           "trainer": "游達榮",
           "recent_runs": "7/2/3/4/10/8",
@@ -1239,7 +1305,8 @@
           "body_weight": 1123,
           "bw_display": "1123 (-9)",
           "bw_status": "黃金標準",
-          "win_odds": 18.0
+          "win_odds": 18.0,
+          "horse_index": 61.5
         },
         {
           "no": 8,
@@ -1247,8 +1314,8 @@
           "draw": 1,
           "weight_lbs": 124.0,
           "weight_display": "124",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 47.0,
+          "rating_display": "47",
           "jockey": "奧爾民",
           "trainer": "韋達",
           "recent_runs": "5/2/3/8/7/6",
@@ -1256,7 +1323,8 @@
           "body_weight": 1072,
           "bw_display": "1072 (+13)",
           "bw_status": "黃金標準",
-          "win_odds": 7.9
+          "win_odds": 8.1,
+          "horse_index": 69.0
         },
         {
           "no": 9,
@@ -1264,8 +1332,8 @@
           "draw": 9,
           "weight_lbs": 122.0,
           "weight_display": "122",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 45.0,
+          "rating_display": "45",
           "jockey": "杜苑欣",
           "trainer": "告東尼",
           "recent_runs": "8/11/10/10/4/3",
@@ -1273,7 +1341,8 @@
           "body_weight": 1042,
           "bw_display": "1042 (+6)",
           "bw_status": "黃金標準",
-          "win_odds": 9.7
+          "win_odds": 10.0,
+          "horse_index": 60.1
         },
         {
           "no": 10,
@@ -1281,8 +1350,8 @@
           "draw": 10,
           "weight_lbs": 122.0,
           "weight_display": "122",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 45.0,
+          "rating_display": "45",
           "jockey": "巴度",
           "trainer": "徐雨石",
           "recent_runs": "1/3/12/4/3/2",
@@ -1290,7 +1359,8 @@
           "body_weight": 1115,
           "bw_display": "1115 (+6)",
           "bw_status": "黃金標準",
-          "win_odds": 13.0
+          "win_odds": 14.0,
+          "horse_index": 70.9
         },
         {
           "no": 11,
@@ -1298,8 +1368,8 @@
           "draw": 2,
           "weight_lbs": 122.0,
           "weight_display": "122",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 45.0,
+          "rating_display": "45",
           "jockey": "何澤堯",
           "trainer": "伍鵬志",
           "recent_runs": "10/10/14/12",
@@ -1307,7 +1377,8 @@
           "body_weight": 1095,
           "bw_display": "1095 (+1)",
           "bw_status": "黃金標準",
-          "win_odds": 15.0
+          "win_odds": 16.0,
+          "horse_index": 64.8
         },
         {
           "no": 12,
@@ -1315,8 +1386,8 @@
           "draw": 8,
           "weight_lbs": 118.0,
           "weight_display": "118",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 41.0,
+          "rating_display": "41",
           "jockey": "希威森",
           "trainer": "呂健威",
           "recent_runs": "5/9/8/10/3/12",
@@ -1324,7 +1395,8 @@
           "body_weight": 1153,
           "bw_display": "1153 (-5)",
           "bw_status": "黃金標準",
-          "win_odds": 28.0
+          "win_odds": 28.0,
+          "horse_index": 62.1
         }
       ],
       "schedule_order": 6,
@@ -1349,8 +1421,8 @@
           "draw": 2,
           "weight_lbs": 134.0,
           "weight_display": "134",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 78.0,
+          "rating_display": "78",
           "jockey": "潘頓",
           "trainer": "姚本輝",
           "recent_runs": "5/1/7/5/4/11",
@@ -1358,7 +1430,8 @@
           "body_weight": 1110,
           "bw_display": "1110 (+0)",
           "bw_status": "黃金標準",
-          "win_odds": 9.6
+          "win_odds": 9.7,
+          "horse_index": 72.8
         },
         {
           "no": 2,
@@ -1366,8 +1439,8 @@
           "draw": 10,
           "weight_lbs": 133.0,
           "weight_display": "133",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 77.0,
+          "rating_display": "77",
           "jockey": "莫雅",
           "trainer": "游達榮",
           "recent_runs": "7/4/4/6/4/1",
@@ -1375,7 +1448,8 @@
           "body_weight": 1106,
           "bw_display": "1106 (+1)",
           "bw_status": "黃金標準",
-          "win_odds": 18.0
+          "win_odds": 18.0,
+          "horse_index": 65.7
         },
         {
           "no": 3,
@@ -1383,8 +1457,8 @@
           "draw": 11,
           "weight_lbs": 130.0,
           "weight_display": "130",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 74.0,
+          "rating_display": "74",
           "jockey": "何澤堯",
           "trainer": "葉楚航",
           "recent_runs": "1/11/3/1/12/6",
@@ -1392,7 +1466,8 @@
           "body_weight": 1137,
           "bw_display": "1137 (+19)",
           "bw_status": "黃金標準",
-          "win_odds": 26.0
+          "win_odds": 25.0,
+          "horse_index": 70.8
         },
         {
           "no": 4,
@@ -1400,8 +1475,8 @@
           "draw": 4,
           "weight_lbs": 128.0,
           "weight_display": "128",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 72.0,
+          "rating_display": "72",
           "jockey": "布宜學",
           "trainer": "告東尼",
           "recent_runs": "1/10/5/2/9/13",
@@ -1409,7 +1484,8 @@
           "body_weight": 1119,
           "bw_display": "1119 (+1)",
           "bw_status": "黃金標準",
-          "win_odds": 4.5
+          "win_odds": 4.6,
+          "horse_index": 73.8
         },
         {
           "no": 5,
@@ -1417,8 +1493,8 @@
           "draw": 6,
           "weight_lbs": 127.0,
           "weight_display": "127",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 71.0,
+          "rating_display": "71",
           "jockey": "周俊樂",
           "trainer": "呂健威",
           "recent_runs": "1/7/6/4/3/2",
@@ -1426,7 +1502,8 @@
           "body_weight": 1055,
           "bw_display": "1055 (+10)",
           "bw_status": "黃金標準",
-          "win_odds": 14.0
+          "win_odds": 14.0,
+          "horse_index": 72.4
         },
         {
           "no": 6,
@@ -1434,8 +1511,8 @@
           "draw": 3,
           "weight_lbs": 127.0,
           "weight_display": "127",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 71.0,
+          "rating_display": "71",
           "jockey": "麥道朗",
           "trainer": "賀賢",
           "recent_runs": "2/5/7/4/2/6",
@@ -1443,7 +1520,8 @@
           "body_weight": 1106,
           "bw_display": "1106 (+5)",
           "bw_status": "黃金標準",
-          "win_odds": 5.8
+          "win_odds": 5.9,
+          "horse_index": 73.7
         },
         {
           "no": 7,
@@ -1451,8 +1529,8 @@
           "draw": 7,
           "weight_lbs": 125.0,
           "weight_display": "125",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 69.0,
+          "rating_display": "69",
           "jockey": "麥文堅",
           "trainer": "方嘉柏",
           "recent_runs": "1/7/1/9/13/2",
@@ -1460,7 +1538,8 @@
           "body_weight": 1181,
           "bw_display": "1181 (+15)",
           "bw_status": "黃金標準",
-          "win_odds": 6.0
+          "win_odds": 5.6,
+          "horse_index": 72.5
         },
         {
           "no": 8,
@@ -1468,8 +1547,8 @@
           "draw": 8,
           "weight_lbs": 125.0,
           "weight_display": "125",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 69.0,
+          "rating_display": "69",
           "jockey": "莫雷拉",
           "trainer": "蔡約翰",
           "recent_runs": "4/3/6/4/5/1",
@@ -1477,7 +1556,8 @@
           "body_weight": 1229,
           "bw_display": "1229 (-4)",
           "bw_status": "身材魁梧",
-          "win_odds": 5.6
+          "win_odds": 5.7,
+          "horse_index": 70.6
         },
         {
           "no": 9,
@@ -1485,8 +1565,8 @@
           "draw": 12,
           "weight_lbs": 122.0,
           "weight_display": "122",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 66.0,
+          "rating_display": "66",
           "jockey": "巴米高",
           "trainer": "韋達",
           "recent_runs": "5/3/12/4/5/1",
@@ -1494,7 +1574,8 @@
           "body_weight": 1137,
           "bw_display": "1137 (+7)",
           "bw_status": "黃金標準",
-          "win_odds": 14.0
+          "win_odds": 14.0,
+          "horse_index": 67.0
         },
         {
           "no": 10,
@@ -1502,8 +1583,8 @@
           "draw": 1,
           "weight_lbs": 121.0,
           "weight_display": "121",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 65.0,
+          "rating_display": "65",
           "jockey": "李慕華",
           "trainer": "大衛希斯",
           "recent_runs": "4/8/1/7/6/8",
@@ -1511,7 +1592,8 @@
           "body_weight": 1141,
           "bw_display": "1141 (-9)",
           "bw_status": "黃金標準",
-          "win_odds": 29.0
+          "win_odds": 29.0,
+          "horse_index": 74.1
         },
         {
           "no": 11,
@@ -1519,8 +1601,8 @@
           "draw": 5,
           "weight_lbs": 119.0,
           "weight_display": "119",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 63.0,
+          "rating_display": "63",
           "jockey": "奧璇璧",
           "trainer": "巫偉傑",
           "recent_runs": "7/4/6/6/3/3",
@@ -1528,7 +1610,8 @@
           "body_weight": 1107,
           "bw_display": "1107 (+6)",
           "bw_status": "黃金標準",
-          "win_odds": 17.0
+          "win_odds": 17.0,
+          "horse_index": 66.2
         },
         {
           "no": 12,
@@ -1536,8 +1619,8 @@
           "draw": 9,
           "weight_lbs": 118.0,
           "weight_display": "118",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 62.0,
+          "rating_display": "62",
           "jockey": "金美琪",
           "trainer": "大衛希斯",
           "recent_runs": "3/5/1/10/6/4",
@@ -1545,7 +1628,8 @@
           "body_weight": 1060,
           "bw_display": "1060 (+12)",
           "bw_status": "黃金標準",
-          "win_odds": 19.0
+          "win_odds": 19.0,
+          "horse_index": 71.7
         }
       ],
       "schedule_order": 7,
@@ -1570,8 +1654,8 @@
           "draw": 8,
           "weight_lbs": 135.0,
           "weight_display": "135",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 80.0,
+          "rating_display": "80",
           "jockey": "布宜學",
           "trainer": "徐雨石",
           "recent_runs": "8/1/8",
@@ -1579,7 +1663,8 @@
           "body_weight": 1198,
           "bw_display": "1198 (+10)",
           "bw_status": "黃金標準",
-          "win_odds": 10.0
+          "win_odds": 10.0,
+          "horse_index": 66.4
         },
         {
           "no": 2,
@@ -1587,8 +1672,8 @@
           "draw": 9,
           "weight_lbs": 132.0,
           "weight_display": "132",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 77.0,
+          "rating_display": "77",
           "jockey": "麥文堅",
           "trainer": "方嘉柏",
           "recent_runs": "2/4/12/4/1/9",
@@ -1596,7 +1681,8 @@
           "body_weight": 1158,
           "bw_display": "1158 (-13)",
           "bw_status": "黃金標準",
-          "win_odds": 16.0
+          "win_odds": 16.0,
+          "horse_index": 69.5
         },
         {
           "no": 3,
@@ -1604,8 +1690,8 @@
           "draw": 11,
           "weight_lbs": 131.0,
           "weight_display": "131",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 76.0,
+          "rating_display": "76",
           "jockey": "麥道朗",
           "trainer": "韋達",
           "recent_runs": "2/1/1/1/5/3",
@@ -1613,7 +1699,8 @@
           "body_weight": 1159,
           "bw_display": "1159 (+34)",
           "bw_status": "大幅波動",
-          "win_odds": 13.0
+          "win_odds": 13.0,
+          "horse_index": 72.1
         },
         {
           "no": 4,
@@ -1621,8 +1708,8 @@
           "draw": 12,
           "weight_lbs": 131.0,
           "weight_display": "131",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 76.0,
+          "rating_display": "76",
           "jockey": "莫雅",
           "trainer": "沈集成",
           "recent_runs": "1/1/2/1/3/1",
@@ -1630,7 +1717,8 @@
           "body_weight": 1046,
           "bw_display": "1046 (-4)",
           "bw_status": "黃金標準",
-          "win_odds": 10.0
+          "win_odds": 9.3,
+          "horse_index": 79.0
         },
         {
           "no": 5,
@@ -1638,8 +1726,8 @@
           "draw": 2,
           "weight_lbs": 131.0,
           "weight_display": "131",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 76.0,
+          "rating_display": "76",
           "jockey": "潘頓",
           "trainer": "告東尼",
           "recent_runs": "2/12/1/1/1",
@@ -1647,7 +1735,8 @@
           "body_weight": 1216,
           "bw_display": "1216 (+10)",
           "bw_status": "黃金標準",
-          "win_odds": 2.4
+          "win_odds": 2.3,
+          "horse_index": 79.4
         },
         {
           "no": 6,
@@ -1655,8 +1744,8 @@
           "draw": 5,
           "weight_lbs": 130.0,
           "weight_display": "130",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 75.0,
+          "rating_display": "75",
           "jockey": "莫雷拉",
           "trainer": "方嘉柏",
           "recent_runs": "6/7/1/5/3/3",
@@ -1664,7 +1753,8 @@
           "body_weight": 1188,
           "bw_display": "1188 (-9)",
           "bw_status": "黃金標準",
-          "win_odds": 13.0
+          "win_odds": 13.0,
+          "horse_index": 71.0
         },
         {
           "no": 7,
@@ -1672,8 +1762,8 @@
           "draw": 4,
           "weight_lbs": 128.0,
           "weight_display": "128",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 73.0,
+          "rating_display": "73",
           "jockey": "奧璇璧",
           "trainer": "文家良",
           "recent_runs": "2/2/1/2/1/5",
@@ -1681,7 +1771,8 @@
           "body_weight": 1119,
           "bw_display": "1119 (+4)",
           "bw_status": "黃金標準",
-          "win_odds": 6.6
+          "win_odds": 6.7,
+          "horse_index": 77.2
         },
         {
           "no": 8,
@@ -1689,8 +1780,8 @@
           "draw": 10,
           "weight_lbs": 127.0,
           "weight_display": "127",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 72.0,
+          "rating_display": "72",
           "jockey": "何澤堯",
           "trainer": "蔡約翰",
           "recent_runs": "1/9/9/10/4/6",
@@ -1698,7 +1789,8 @@
           "body_weight": 1031,
           "bw_display": "1031 (+3)",
           "bw_status": "黃金標準",
-          "win_odds": 24.0
+          "win_odds": 24.0,
+          "horse_index": 70.8
         },
         {
           "no": 9,
@@ -1706,8 +1798,8 @@
           "draw": 1,
           "weight_lbs": 125.0,
           "weight_display": "125",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 70.0,
+          "rating_display": "70",
           "jockey": "李慕華",
           "trainer": "羅富全",
           "recent_runs": "1/5/7/5/6/8",
@@ -1715,7 +1807,8 @@
           "body_weight": 1139,
           "bw_display": "1139 (+10)",
           "bw_status": "黃金標準",
-          "win_odds": 16.0
+          "win_odds": 17.0,
+          "horse_index": 75.8
         },
         {
           "no": 10,
@@ -1723,8 +1816,8 @@
           "draw": 7,
           "weight_lbs": 123.0,
           "weight_display": "123",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 68.0,
+          "rating_display": "68",
           "jockey": "周俊樂",
           "trainer": "黎昭昇",
           "recent_runs": "1/4/6/8/13/4",
@@ -1732,7 +1825,8 @@
           "body_weight": 1260,
           "bw_display": "1260 (+14)",
           "bw_status": "身材魁梧",
-          "win_odds": 28.0
+          "win_odds": 28.0,
+          "horse_index": 68.7
         },
         {
           "no": 11,
@@ -1740,8 +1834,8 @@
           "draw": 6,
           "weight_lbs": 121.0,
           "weight_display": "121",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 66.0,
+          "rating_display": "66",
           "jockey": "巴米高",
           "trainer": "賀賢",
           "recent_runs": "1/4/1/1/2/5",
@@ -1749,7 +1843,8 @@
           "body_weight": 1222,
           "bw_display": "1222 (-1)",
           "bw_status": "身材魁梧",
-          "win_odds": 17.0
+          "win_odds": 17.0,
+          "horse_index": 79.3
         },
         {
           "no": 12,
@@ -1757,8 +1852,8 @@
           "draw": 3,
           "weight_lbs": 118.0,
           "weight_display": "118",
-          "rating": 60.0,
-          "rating_display": "60",
+          "rating": 61.0,
+          "rating_display": "61",
           "jockey": "金美琪",
           "trainer": "鄭俊偉",
           "recent_runs": "4/1/4/1/5/3",
@@ -1766,7 +1861,8 @@
           "body_weight": 1154,
           "bw_display": "1154 (+1)",
           "bw_status": "黃金標準",
-          "win_odds": 23.0
+          "win_odds": 24.0,
+          "horse_index": 76.5
         }
       ],
       "schedule_order": 8,
