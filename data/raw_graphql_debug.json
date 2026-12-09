@@ -1,6 +1,6 @@
 {
   "total_races": 2,
-  "elapsed_seconds": 32.13,
+  "elapsed_seconds": 26.83,
   "racecard_summary": [
     {
       "race_no": 1,
@@ -10,7 +10,8 @@
         "course": "跑馬地",
         "class_name": "讓賽",
         "track_feature": "\"B\" 賽道",
-        "race_time": ""
+        "race_time": "",
+        "race_status": "UPCOMING"
       },
       "runner_count": 12
     }
@@ -21,7 +22,7 @@
       "found": false,
       "probe_2026/12/09": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-09/HV/1",
       "probe_2026/12/08": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-09/HV/3",
-      "probe_2026/12/10": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-09/HV/3"
+      "probe_2026/12/10": "https://bet.hkjc.com/ch/racing/wp/2026-12-10/S1/1"
     },
     {
       "simulcast": "S2",

@@ -2,13 +2,14 @@
   "race_date": "2026/12/09",
   "course_code": "HV",
   "source_url": "https://racing.hkjc.com/zh-hk/local/information/racecard?raceDate=2026/12/09&Racecourse=HV&RaceNo=1",
-  "fetched_at_hkt": "2026-12-09T19:15:51.516837+08:00",
+  "fetched_at_hkt": "2026-12-09T19:28:07.944731+08:00",
   "races": [
     {
       "race_type": "local",
       "venue_code": "HV",
       "race_date_used": "2026/12/09",
       "race_time": "18:30",
+      "race_status": "UPCOMING",
       "race_no": 1,
       "race_label": "第1場",
       "distance": "1200",
@@ -217,6 +218,7 @@
       "venue_code": "HV",
       "race_date_used": "2026/12/09",
       "race_time": "19:00",
+      "race_status": "UPCOMING",
       "race_no": 2,
       "race_label": "第2場",
       "distance": "1650",
