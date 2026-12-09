@@ -2,7 +2,7 @@
   "race_date": "2026/12/09",
   "course_code": "HV",
   "source_url": "https://racing.hkjc.com/zh-hk/local/information/racecard?raceDate=2026/12/09&Racecourse=HV&RaceNo=1",
-  "fetched_at_hkt": "2026-12-09T19:03:44.428562+08:00",
+  "fetched_at_hkt": "2026-12-09T19:15:51.516837+08:00",
   "races": [
     {
       "race_type": "local",
@@ -11,6 +11,214 @@
       "race_time": "18:30",
       "race_no": 1,
       "race_label": "第1場",
+      "distance": "1200",
+      "course": "跑馬地",
+      "class_name": "讓賽",
+      "track_feature": "\"B\" 賽道",
+      "runners": [
+        {
+          "no": 1,
+          "name": "蓮冠皇",
+          "draw": 3,
+          "weight_lbs": 135.0,
+          "weight_display": "135",
+          "rating": 60.0,
+          "rating_display": "60",
+          "jockey": "潘頓",
+          "trainer": "廖康銘",
+          "recent_runs": "3/9/5/7/5/9",
+          "running_style": "居中順走",
+          "body_weight": "N/A",
+          "bw_display": "N/A",
+          "win_odds": 3.3
+        },
+        {
+          "no": 2,
+          "name": "駿毅快車",
+          "draw": 6,
+          "weight_lbs": 131.0,
+          "weight_display": "131",
+          "rating": 56.0,
+          "rating_display": "56",
+          "jockey": "黎應揚",
+          "trainer": "姚本輝",
+          "recent_runs": "9/11/5/12/8/4",
+          "running_style": "後上",
+          "body_weight": "N/A",
+          "bw_display": "N/A",
+          "win_odds": 9.8
+        },
+        {
+          "no": 3,
+          "name": "環球英雄",
+          "draw": 10,
+          "weight_lbs": 130.0,
+          "weight_display": "130",
+          "rating": 55.0,
+          "rating_display": "55",
+          "jockey": "麥文堅",
+          "trainer": "大衛希斯",
+          "recent_runs": "5/4/2/6/12/6",
+          "running_style": "前置機動",
+          "body_weight": "N/A",
+          "bw_display": "N/A",
+          "win_odds": 17.0
+        },
+        {
+          "no": 4,
+          "name": "紅愛舍",
+          "draw": 1,
+          "weight_lbs": 129.0,
+          "weight_display": "129",
+          "rating": 54.0,
+          "rating_display": "54",
+          "jockey": "紀仁安",
+          "trainer": "韋達",
+          "recent_runs": "14/7/7/8/9/1",
+          "running_style": "後上",
+          "body_weight": "N/A",
+          "bw_display": "N/A",
+          "win_odds": 6.9
+        },
+        {
+          "no": 5,
+          "name": "鴻圖新星",
+          "draw": 11,
+          "weight_lbs": 129.0,
+          "weight_display": "129",
+          "rating": 54.0,
+          "rating_display": "54",
+          "jockey": "艾道拿",
+          "trainer": "蔡約翰",
+          "recent_runs": "8/7/6/7/4/1",
+          "running_style": "居中順走",
+          "body_weight": "N/A",
+          "bw_display": "N/A",
+          "win_odds": 8.6
+        },
+        {
+          "no": 6,
+          "name": "順善寶",
+          "draw": 8,
+          "weight_lbs": 129.0,
+          "weight_display": "129",
+          "rating": 54.0,
+          "rating_display": "54",
+          "jockey": "莫雷拉",
+          "trainer": "方嘉柏",
+          "recent_runs": "2/1/3/1/2/2",
+          "running_style": "前置機動",
+          "body_weight": "N/A",
+          "bw_display": "N/A",
+          "win_odds": 49.0
+        },
+        {
+          "no": 7,
+          "name": "凝聚美麗",
+          "draw": 9,
+          "weight_lbs": 128.0,
+          "weight_display": "128",
+          "rating": 53.0,
+          "rating_display": "53",
+          "jockey": "袁幸堯",
+          "trainer": "甘敏斯",
+          "recent_runs": "8/9/2/5/4/13",
+          "running_style": "居中順走",
+          "body_weight": "N/A",
+          "bw_display": "N/A",
+          "win_odds": 14.0
+        },
+        {
+          "no": 8,
+          "name": "隨意門",
+          "draw": 5,
+          "weight_lbs": 127.0,
+          "weight_display": "127",
+          "rating": 52.0,
+          "rating_display": "52",
+          "jockey": "梁家俊",
+          "trainer": "巫偉傑",
+          "recent_runs": "11",
+          "running_style": "後上",
+          "body_weight": "N/A",
+          "bw_display": "N/A",
+          "win_odds": 33.0
+        },
+        {
+          "no": 9,
+          "name": "創寶駒",
+          "draw": 2,
+          "weight_lbs": 131.0,
+          "weight_display": "131",
+          "rating": 56.0,
+          "rating_display": "56",
+          "jockey": "麥道朗",
+          "trainer": "黎昭昇",
+          "recent_runs": "2/5/2/4/2/3",
+          "running_style": "前置機動",
+          "body_weight": "N/A",
+          "bw_display": "N/A",
+          "win_odds": 22.0
+        },
+        {
+          "no": 10,
+          "name": "團結戰靈",
+          "draw": 4,
+          "weight_lbs": 118.0,
+          "weight_display": "118",
+          "rating": 43.0,
+          "rating_display": "43",
+          "jockey": "田泰安",
+          "trainer": "桂福特",
+          "recent_runs": "3/7/9/9/3/4",
+          "running_style": "居中順走",
+          "body_weight": "N/A",
+          "bw_display": "N/A",
+          "win_odds": 22.0
+        },
+        {
+          "no": 11,
+          "name": "經典多寶",
+          "draw": 7,
+          "weight_lbs": 116.0,
+          "weight_display": "116",
+          "rating": 41.0,
+          "rating_display": "41",
+          "jockey": "楊明綸",
+          "trainer": "蘇偉賢",
+          "recent_runs": "7/4/7/10/14/13",
+          "running_style": "居中順走",
+          "body_weight": "N/A",
+          "bw_display": "N/A",
+          "win_odds": 4.5
+        },
+        {
+          "no": 12,
+          "name": "快樂高球",
+          "draw": 12,
+          "weight_lbs": 116.0,
+          "weight_display": "116",
+          "rating": 41.0,
+          "rating_display": "41",
+          "jockey": "班德禮",
+          "trainer": "羅富全",
+          "recent_runs": "9/12/11/9/2/5",
+          "running_style": "後上",
+          "body_weight": "N/A",
+          "bw_display": "N/A",
+          "win_odds": 18.0
+        }
+      ],
+      "schedule_order": 1,
+      "race_datetime": "2026-12-09T18:30:00+08:00"
+    },
+    {
+      "race_type": "local",
+      "venue_code": "HV",
+      "race_date_used": "2026/12/09",
+      "race_time": "19:00",
+      "race_no": 2,
+      "race_label": "第2場",
       "distance": "1650",
       "course": "跑馬地",
       "class_name": "讓賽",
@@ -30,7 +238,7 @@
           "running_style": "居中順走",
           "body_weight": "N/A",
           "bw_display": "N/A",
-          "win_odds": 3.3
+          "win_odds": 11.0
         },
         {
           "no": 2,
@@ -46,7 +254,7 @@
           "running_style": "前置機動",
           "body_weight": "N/A",
           "bw_display": "N/A",
-          "win_odds": 9.8
+          "win_odds": 6.0
         },
         {
           "no": 3,
@@ -62,7 +270,7 @@
           "running_style": "居中順走",
           "body_weight": "N/A",
           "bw_display": "N/A",
-          "win_odds": 17.0
+          "win_odds": 13.0
         },
         {
           "no": 4,
@@ -78,7 +286,7 @@
           "running_style": "居中順走",
           "body_weight": "N/A",
           "bw_display": "N/A",
-          "win_odds": 6.9
+          "win_odds": 11.0
         },
         {
           "no": 5,
@@ -94,7 +302,7 @@
           "running_style": "後上",
           "body_weight": "N/A",
           "bw_display": "N/A",
-          "win_odds": 8.6
+          "win_odds": 19.0
         },
         {
           "no": 6,
@@ -110,7 +318,7 @@
           "running_style": "後上",
           "body_weight": "N/A",
           "bw_display": "N/A",
-          "win_odds": 49.0
+          "win_odds": 48.0
         },
         {
           "no": 7,
@@ -126,7 +334,7 @@
           "running_style": "前置機動",
           "body_weight": "N/A",
           "bw_display": "N/A",
-          "win_odds": 14.0
+          "win_odds": 2.4
         },
         {
           "no": 8,
@@ -142,7 +350,7 @@
           "running_style": "前置機動",
           "body_weight": "N/A",
           "bw_display": "N/A",
-          "win_odds": 33.0
+          "win_odds": 9.3
         },
         {
           "no": 9,
@@ -158,7 +366,7 @@
           "running_style": "後上",
           "body_weight": "N/A",
           "bw_display": "N/A",
-          "win_odds": 22.0
+          "win_odds": 8.7
         },
         {
           "no": 10,
@@ -174,7 +382,7 @@
           "running_style": "後上",
           "body_weight": "N/A",
           "bw_display": "N/A",
-          "win_odds": 22.0
+          "win_odds": 47.0
         },
         {
           "no": 11,
@@ -190,7 +398,7 @@
           "running_style": "居中順走",
           "body_weight": "N/A",
           "bw_display": "N/A",
-          "win_odds": 4.5
+          "win_odds": 15.0
         },
         {
           "no": 12,
@@ -206,11 +414,11 @@
           "running_style": "後上",
           "body_weight": "N/A",
           "bw_display": "N/A",
-          "win_odds": 18.0
+          "win_odds": 90.0
         }
       ],
-      "schedule_order": 1,
-      "race_datetime": "2026-12-09T18:30:00+08:00"
+      "schedule_order": 2,
+      "race_datetime": "2026-12-09T19:00:00+08:00"
     }
   ]
 }
