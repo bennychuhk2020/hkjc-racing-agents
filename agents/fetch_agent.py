@@ -246,7 +246,6 @@ def compute_pure_horse_index(
   """計算純基本面『指數(HI)』（0-100），完全不考慮獨贏賠率。"""
   score = 60.0
 
-  # 1. 近績表現（最多最近 6 次）
   recent_str = str(runner.get("recent_runs") or "")
   runs = [
       int(x)
@@ -273,7 +272,6 @@ def compute_pure_horse_index(
       perf_pts += pts * (w / w_sum)
     score += perf_pts
 
-  # 2. 檔位與途程影響
   draw = safe_int(runner.get("draw"), 7)
   dist = safe_int(distance_str, 1400)
   if draw <= 3:
@@ -283,21 +281,18 @@ def compute_pure_horse_index(
   elif draw >= 11:
     score -= 3.0 if dist <= 1200 else 1.8
 
-  # 3. 負磅與評分性價比
   weight_lbs = safe_float(runner.get("weight_lbs"), 125.0) or 125.0
   score += (126.0 - weight_lbs) * 0.25
 
   rating = safe_float(runner.get("rating"), 60.0) or 60.0
   score += (rating - 60.0) * 0.08
 
-  # 4. 排位體重與狀態穩定度
   bw_status = str(runner.get("bw_status") or "")
   if bw_status == "黃金標準":
     score += 1.5
   elif bw_status in {"大幅波動", "明顯減磅"}:
     score -= 2.0
 
-  # 5. 騎練加成
   top_jockeys = {
       "潘頓",
       "莫雷拉",
@@ -385,25 +380,30 @@ async def detect_meeting_params(page: Page) -> tuple[str, str]:
   return race_date, course
 
 
-async def detect_total_local_races(page: Page) -> int:
-  """從排位表頂部場次導航列偵測當日總場次（例如 9 場或 10 場）。"""
-  max_no = await page.evaluate("""
-    () => {
-      let maxFound = 0;
-      const links = Array.from(document.querySelectorAll("a[href*='RaceNo='], a[href*='raceno=']"));
-      links.forEach(a => {
-        const m = (a.getAttribute("href") || "").match(/RaceNo=(\\d{1,2})/i);
-        if (m) {
-          const n = parseInt(m[1], 10);
-          if (n >= 1 && n <= 12 && n > maxFound) maxFound = n;
+async def click_local_race_tab(page: Page, race_no: int) -> bool:
+  """在排位表頁面上主動點擊指定場次按鈕/連結（解決 SPA 路由快取停留在舊場次的問題）。"""
+  clicked = await page.evaluate(
+      """
+      (targetNo) => {
+        const strNo = String(targetNo);
+        const candidates = Array.from(
+          document.querySelectorAll("a[href*='RaceNo='], a[href*='raceno='], .raceNum a, .f_fs13 a, td a")
+        );
+        for (const el of candidates) {
+          const href = el.getAttribute("href") || "";
+          const txt = (el.innerText || "").trim();
+          const m = href.match(/RaceNo=(\\d{1,2})/i);
+          if ((m && parseInt(m[1], 10) === targetNo) || txt === strNo || txt === `第${targetNo}場`) {
+            el.click();
+            return true;
+          }
         }
-      });
-      return maxFound;
-    }
-  """)
-  if isinstance(max_no, int) and 5 <= max_no <= 12:
-    return max_no
-  return int(os.getenv("HKJC_MAX_RACES", "11"))
+        return false;
+      }
+      """,
+      race_no,
+  )
+  return bool(clicked)
 
 
 def extract_overseas_meta_from_text(
@@ -668,7 +668,6 @@ async def parse_runners_from_dom(
       if not (1 <= draw <= 24):
         draw = 7
 
-      # 精準擷取「現時評分」：先讀 rating 欄位，若表頭漏對則自動從同列合理數值推斷
       rating: float | None = None
       if "rating" in col_map:
         cand_r = safe_float(row[col_map["rating"]], None)
@@ -1016,8 +1015,8 @@ async def fetch_race_via_bet_page(
   page.on("response", on_resp)
   full_text = ""
   try:
-    await page.goto(bet_url, wait_until="domcontentloaded", timeout=15000)
-    await page.wait_for_timeout(1300)
+    await page.goto(bet_url, wait_until="domcontentloaded", timeout=18000)
+    await page.wait_for_timeout(1600)
 
     final_url = page.url.upper()
     m_landed = re.search(rf"/{v_upper}/(\d+)", final_url)
@@ -1404,6 +1403,7 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
   overseas_debug: list[dict[str, Any]] = []
   odds_diagnostics: list[dict[str, Any]] = []
 
+  max_local_races = int(os.getenv("HKJC_MAX_RACES", "11"))
   include_overseas = (
       os.getenv("HKJC_INCLUDE_OVERSEAS", "true").lower() == "true"
   )
@@ -1448,9 +1448,8 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
       await page.wait_for_selector("table", timeout=8000)
 
       race_date, course = await detect_meeting_params(page)
-      max_local_races = await detect_total_local_races(page)
       print(
-          f"[{elapsed()}] Detected meeting -> race_date={race_date}, local_course={course}, max_local_races={max_local_races}"
+          f"[{elapsed()}] Detected meeting -> race_date={race_date}, local_course={course}"
       )
 
       local_by_no: dict[int, dict[str, Any]] = {}
@@ -1474,6 +1473,13 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
           runners, meta, eval_info = await parse_runners_from_dom(
               page, course, race_no=race_no
           )
+          # 若頁面實際場次與目標不符（例如 SPA 快取仍停在第 8 場），主動點擊第 race_no 場分頁並重新解析
+          if safe_int(meta.get("detected_race_no"), race_no) != race_no:
+            if await click_local_race_tab(page, race_no):
+              await page.wait_for_timeout(1000)
+              runners, meta, eval_info = await parse_runners_from_dom(
+                  page, course, race_no=race_no
+              )
         except Exception:
           runners = []
 
@@ -1513,7 +1519,7 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
           )
 
         if race_no not in local_by_no:
-          bet_race, bet_info = await fetch_race_via_bet_page(
+          bet_race, _ = await fetch_race_via_bet_page(
               context, race_date, course, race_no, race_type="local"
           )
           if bet_race is not None:
