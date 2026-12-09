@@ -99,7 +99,6 @@ def safe_int(value: Any, default: int) -> int:
 
 
 def normalize_time_str(raw: Any) -> str:
-  """將各類時間字串正規化為 'HH:MM'（24小時制）。"""
   if not raw:
     return ""
   s = str(raw).strip()
@@ -285,12 +284,16 @@ def extract_overseas_meta_from_text(
     full_text: str, s_code: str, race_no: int
 ) -> dict[str, str]:
   flat = re.sub(r"\s+", " ", full_text or "")
+  is_completed = any(
+      kw in flat for kw in ("派彩", "正式賽果", "已派彩", "賽事完成")
+  )
   meta = {
       "distance": "",
       "course": f"海外轉播 ({s_code})",
       "class_name": "海外賽事",
       "track_feature": "草地跑道",
       "race_time": extract_race_start_time_from_text(flat, race_no=race_no),
+      "race_status": "COMPLETED" if is_completed else "UPCOMING",
   }
 
   dist_m = re.search(r"(\d{3,4})\s*米", flat)
@@ -335,9 +338,13 @@ def extract_race_meta(
 
   anchor = re.search(rf"第\s*{race_no}\s*場", full_text)
   snippet = (
-      full_text[anchor.start() : anchor.start() + 1200]
+      full_text[anchor.start() : anchor.start() + 1400]
       if anchor
       else full_text[:3500]
+  )
+
+  is_completed = any(
+      kw in snippet[:600] for kw in ("派彩", "正式賽果", "已派彩", "頭馬時間")
   )
 
   meta: dict[str, str] = {
@@ -346,6 +353,7 @@ def extract_race_meta(
       "class_name": "N/A",
       "track_feature": "標準賽道",
       "race_time": extract_race_start_time_from_text(snippet, race_no=race_no),
+      "race_status": "COMPLETED" if is_completed else "UPCOMING",
   }
 
   dist_match = re.search(r"(\d{3,4})\s*米", snippet)
@@ -781,7 +789,6 @@ async def fetch_race_via_bet_page(
     r_no: int,
     race_type: str = "overseas",
 ) -> tuple[dict[str, Any] | None, str]:
-  """從 bet.hkjc.com 擷取單場排位與獨贏賠率（同時支援本地 ST/HV 與海外 S1~S4）。"""
   date_hyphen = race_date.replace("/", "-")
   v_upper = venue_code.upper()
   bet_url = f"{BET_WP_BASE_URL}/{date_hyphen}/{v_upper}/{r_no}"
@@ -935,6 +942,7 @@ async def fetch_race_via_bet_page(
           "venue_code": v_upper,
           "race_date_used": race_date,
           "race_time": meta.get("race_time", ""),
+          "race_status": meta.get("race_status", "UPCOMING"),
           "race_no": r_no,
           "race_label": race_label,
           "distance": meta.get("distance", ""),
@@ -984,6 +992,7 @@ async def try_fetch_single_overseas_race(
                   "venue_code": s_code.upper(),
                   "race_date_used": race_date,
                   "race_time": meta.get("race_time", ""),
+                  "race_status": meta.get("race_status", "UPCOMING"),
                   "race_no": r_no,
                   "race_label": f"{s_code.upper()}-{r_no}",
                   "distance": meta.get("distance", ""),
@@ -1174,6 +1183,9 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
   include_overseas = (
       os.getenv("HKJC_INCLUDE_OVERSEAS", "true").lower() == "true"
   )
+  skip_completed = (
+      os.getenv("HKJC_SKIP_COMPLETED", "true").lower() == "true"
+  )
   simulcast_spec = parse_simulcast_spec(
       os.getenv("HKJC_SIMULCAST_SPEC", "")
   )
@@ -1216,59 +1228,55 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
           f"[{elapsed()}] Detected meeting -> race_date={race_date}, local_course={course}"
       )
 
-      local_first_runner = ""
-      use_bet_fallback_for_local = False
-
+      seen_local_sigs: set[tuple[str, int]] = set()
       for race_no in range(1, max_local_races + 1):
-        if not use_bet_fallback_for_local:
-          target_url = build_local_url(
-              race_date=race_date, course=course, race_no=race_no
+        target_url = build_local_url(
+            race_date=race_date, course=course, race_no=race_no
+        )
+        if race_no > 1:
+          await page.goto(
+              target_url, wait_until="domcontentloaded", timeout=20000
           )
-          if race_no > 1:
-            await page.goto(
-                target_url, wait_until="domcontentloaded", timeout=20000
-            )
-            await page.wait_for_timeout(700)
-            await page.wait_for_selector("table", timeout=6000)
+          await page.wait_for_timeout(800)
+          await page.wait_for_selector("table", timeout=6000)
 
-          runners, meta, eval_info = await parse_runners_from_dom(
-              page, course, race_no=race_no
-          )
-          if not runners:
-            if race_no == 1:
-              use_bet_fallback_for_local = True
-            else:
-              break
-          elif race_no == 1:
-            local_first_runner = runners[0]["name"]
-            debug_summary.append({
-                "race_no": race_no,
-                "url": eval_info.get("url"),
-                "meta": meta,
-                "runner_count": len(runners),
-            })
-          elif runners[0]["name"] == local_first_runner:
-            # racing.hkjc.com SPA 快取重複顯示第1場時，自動切換至 bet.hkjc.com 繼續抓餘下場次
-            print(
-                f"[{elapsed()}] [Local] Race {race_no} DOM cached Race 1; switching to bet.hkjc.com fallback..."
-            )
-            use_bet_fallback_for_local = True
+        runners, meta, eval_info = await parse_runners_from_dom(
+            page, course, race_no=race_no
+        )
 
-        if use_bet_fallback_for_local:
+        # 若 racing.hkjc.com SPA 快取重複顯示其他場次或未載入新表格，單場改由 bet.hkjc.com 補抓
+        sig = (
+            (runners[0]["name"], len(runners))
+            if runners
+            else ("", 0)
+        )
+        if not runners or sig in seen_local_sigs:
           bet_race, _ = await fetch_race_via_bet_page(
               context, race_date, course, race_no, race_type="local"
           )
           if bet_race is None:
             break
-          if race_no == 1:
-            local_first_runner = bet_race["runners"][0]["name"]
-          elif bet_race["runners"][0]["name"] == local_first_runner:
+          bet_sig = (
+              bet_race["runners"][0]["name"],
+              len(bet_race["runners"]),
+          )
+          if bet_sig in seen_local_sigs:
             break
+          seen_local_sigs.add(bet_sig)
           races.append(bet_race)
           print(
-              f"[{elapsed()}] [Local-Bet] {bet_race['race_label']}: extracted {len(bet_race['runners'])} runners."
+              f"[{elapsed()}] [Local-Bet] {bet_race['race_label']} ({bet_race['race_status']}): extracted {len(bet_race['runners'])} runners."
           )
           continue
+
+        seen_local_sigs.add(sig)
+        if race_no == 1:
+          debug_summary.append({
+              "race_no": race_no,
+              "url": eval_info.get("url"),
+              "meta": meta,
+              "runner_count": len(runners),
+          })
 
         race_label = f"第{race_no}場"
         races.append({
@@ -1276,6 +1284,7 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
             "venue_code": course,
             "race_date_used": race_date,
             "race_time": meta.get("race_time", ""),
+            "race_status": meta.get("race_status", "UPCOMING"),
             "race_no": race_no,
             "race_label": race_label,
             "distance": meta.get("distance", ""),
@@ -1285,7 +1294,7 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
             "runners": runners,
         })
         print(
-            f"[{elapsed()}] [Local] {race_label}: extracted {len(runners)} runners."
+            f"[{elapsed()}] [Local] {race_label} ({meta.get('race_status', 'UPCOMING')}): extracted {len(runners)} runners."
         )
 
       await page.close()
@@ -1329,10 +1338,15 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
                 f"[{elapsed()}] [Overseas] {item['race_label']} ({item['race_date_used']}): extracted {len(item['runners'])} runners."
             )
 
-      # 對所有本地與海外場次抓取獨贏賠率與開跑時間
-      if race_date and races:
+      # 僅對尚未跑畢（UPCOMING）的場次並發抓取實時獨贏賠率
+      upcoming_races = [
+          r_obj
+          for r_obj in races
+          if r_obj.get("race_status", "UPCOMING") != "COMPLETED"
+      ]
+      if race_date and upcoming_races:
         print(
-            f"[{elapsed()}] Fetching live win odds concurrently for {len(races)} races (workers={concurrency})..."
+            f"[{elapsed()}] Fetching live win odds concurrently for {len(upcoming_races)} upcoming races (workers={concurrency})..."
         )
         odds_tasks = [
             fetch_win_odds_worker(
@@ -1344,7 +1358,7 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
                 race_obj["race_label"],
                 {r["no"]: r["name"] for r in race_obj["runners"]},
             )
-            for race_obj in races
+            for race_obj in upcoming_races
         ]
         odds_results = await asyncio.gather(*odds_tasks)
         odds_by_label: dict[str, dict[int, float]] = {}
@@ -1354,7 +1368,7 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
           meta_by_label[lbl] = m_out
           odds_diagnostics.append(diag)
 
-        for race_obj in races:
+        for race_obj in upcoming_races:
           lbl = race_obj["race_label"]
           o_map = odds_by_label.get(lbl, {})
           m_out = meta_by_label.get(lbl, {})
@@ -1363,6 +1377,13 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
           for r in race_obj["runners"]:
             if r["no"] in o_map:
               r["win_odds"] = o_map[r["no"]]
+
+      if skip_completed:
+        races = [
+            r_obj
+            for r_obj in races
+            if r_obj.get("race_status", "UPCOMING") != "COMPLETED"
+        ]
 
       # 按賽事日期與開跑時間重新排序所有場次
       races.sort(key=build_race_datetime_key)
@@ -1411,7 +1432,7 @@ async def fetch_hkjc_race_data_async() -> dict[str, Any]:
       encoding="utf-8",
   )
   print(
-      f"[{elapsed()}] Saved {len(races)} ordered races to {OUTPUT_DATA_PATH}"
+      f"[{elapsed()}] Saved {len(races)} upcoming ordered races to {OUTPUT_DATA_PATH}"
   )
   return result
 
