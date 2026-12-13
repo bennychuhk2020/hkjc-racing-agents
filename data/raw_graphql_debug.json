@@ -1,163 +1,191 @@
 {
-  "total_races": 8,
-  "elapsed_seconds": 60.74,
+  "total_races": 10,
+  "elapsed_seconds": 57.1,
   "racecard_summary": [
     {
       "race_no": 1,
-      "url": "https://racing.hkjc.com/zh-hk/local/information/racecard?raceDate=2026/12/09&Racecourse=HV&RaceNo=1",
+      "url": "https://racing.hkjc.com/zh-hk/local/information/racecard?raceDate=2026/12/13&Racecourse=ST&RaceNo=1",
       "meta": {
         "detected_race_no": 1,
         "distance": "1200",
-        "course": "跑馬地",
+        "course": "沙田",
         "class_name": "讓賽",
-        "track_feature": "\"B\" 賽道",
-        "race_time": "18:30",
+        "track_feature": "\"A+3\" 賽道",
+        "race_time": "12:25",
         "race_status": "UPCOMING"
       },
-      "runner_count": 12
+      "runner_count": 14
     }
   ],
   "overseas_debug": [
     {
       "simulcast": "S1",
       "found": false,
-      "probe_2026/12/09": "ghost_local_fallback",
-      "probe_2026/12/08": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-09/HV/5",
-      "probe_2026/12/10": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-09/HV/5"
+      "probe_2026/12/13": "ghost_local_fallback",
+      "probe_2026/12/12": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-13/ST/3",
+      "probe_2026/12/14": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-13/ST/3"
     },
     {
       "simulcast": "S2",
       "found": false,
-      "probe_2026/12/09": "ghost_local_fallback",
-      "probe_2026/12/08": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-09/HV/5",
-      "probe_2026/12/10": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-09/HV/5"
+      "probe_2026/12/13": "ghost_local_fallback",
+      "probe_2026/12/12": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-13/ST/3",
+      "probe_2026/12/14": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-13/ST/3"
     },
     {
       "simulcast": "S3",
       "found": false,
-      "probe_2026/12/09": "ghost_local_fallback",
-      "probe_2026/12/08": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-09/HV/5",
-      "probe_2026/12/10": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-09/HV/5"
+      "probe_2026/12/13": "ghost_local_fallback",
+      "probe_2026/12/12": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-13/ST/3",
+      "probe_2026/12/14": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-13/ST/3"
     },
     {
       "simulcast": "S4",
       "found": false,
-      "probe_2026/12/09": "ghost_local_fallback",
-      "probe_2026/12/08": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-09/HV/5",
-      "probe_2026/12/10": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-09/HV/5"
+      "probe_2026/12/13": "ghost_local_fallback",
+      "probe_2026/12/12": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-13/ST/3",
+      "probe_2026/12/14": "redirected:https://bet.hkjc.com/ch/racing/wp/2026-12-13/ST/3"
     }
   ],
   "odds_diagnostics": [
     {
       "race_label": "第1場",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-09/HV/1",
+      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-13/ST/1",
       "redirected_completed": false,
       "graphql_count": 10,
-      "matched_odds_count": 12,
+      "matched_odds_count": 14,
       "sample_odds": {
-        "1": 3.3,
-        "2": 9.8,
-        "3": 17.0,
-        "4": 6.9,
-        "5": 8.6
+        "1": 25.0,
+        "2": 3.6,
+        "3": 22.0,
+        "4": 12.0,
+        "5": 97.0
       }
     },
     {
       "race_label": "第2場",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-09/HV/2",
+      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-13/ST/2",
       "redirected_completed": false,
       "graphql_count": 10,
-      "matched_odds_count": 12,
+      "matched_odds_count": 14,
       "sample_odds": {
-        "1": 11.0,
-        "2": 6.0,
-        "3": 13.0,
-        "4": 11.0,
-        "5": 19.0
+        "1": 28.0,
+        "2": 31.0,
+        "3": 10.0,
+        "4": 4.0,
+        "5": 5.0
       }
     },
     {
       "race_label": "第3場",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-09/HV/3",
+      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-13/ST/3",
       "redirected_completed": false,
       "graphql_count": 10,
-      "matched_odds_count": 12,
+      "matched_odds_count": 14,
       "sample_odds": {
-        "1": 6.4,
-        "2": 15.0,
-        "3": 18.0,
-        "4": 16.0,
-        "5": 74.0
+        "1": 11.0,
+        "2": 7.4,
+        "3": 15.0,
+        "4": 14.0,
+        "5": 53.0
       }
     },
     {
       "race_label": "第4場",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-09/HV/4",
+      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-13/ST/4",
       "redirected_completed": false,
-      "graphql_count": 8,
-      "matched_odds_count": 12,
+      "graphql_count": 10,
+      "matched_odds_count": 11,
       "sample_odds": {
-        "1": 3.0,
-        "2": 6.1,
-        "3": 32.0,
-        "4": 6.4,
-        "5": 33.0
+        "1": 8.5,
+        "2": 13.0,
+        "3": 23.0,
+        "4": 35.0,
+        "5": 5.8
       }
     },
     {
       "race_label": "第5場",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-09/HV/5",
+      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-13/ST/5",
       "redirected_completed": false,
       "graphql_count": 10,
-      "matched_odds_count": 12,
+      "matched_odds_count": 9,
       "sample_odds": {
-        "1": 9.1,
-        "2": 12.0,
-        "3": 14.0,
-        "4": 9.3,
-        "5": 13.0
+        "1": 1.0,
+        "2": 73.0,
+        "3": 48.0,
+        "4": 53.0,
+        "5": 98.0
       }
     },
     {
       "race_label": "第6場",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-09/HV/6",
+      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-13/ST/6",
       "redirected_completed": false,
       "graphql_count": 10,
-      "matched_odds_count": 12,
+      "matched_odds_count": 14,
       "sample_odds": {
-        "1": 8.4,
-        "2": 4.5,
-        "3": 12.0,
-        "4": 8.9,
-        "5": 27.0
+        "1": 32.0,
+        "2": 34.0,
+        "3": 14.0,
+        "4": 8.1,
+        "5": 9.7
       }
     },
     {
       "race_label": "第7場",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-09/HV/7",
+      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-13/ST/7",
       "redirected_completed": false,
       "graphql_count": 10,
-      "matched_odds_count": 12,
+      "matched_odds_count": 14,
       "sample_odds": {
-        "1": 9.9,
-        "2": 18.0,
-        "3": 25.0,
-        "4": 4.6,
-        "5": 15.0
+        "1": 3.3,
+        "2": 19.0,
+        "3": 38.0,
+        "4": 15.0,
+        "5": 10.0
       }
     },
     {
       "race_label": "第8場",
-      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-09/HV/8",
+      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-13/ST/8",
       "redirected_completed": false,
       "graphql_count": 10,
-      "matched_odds_count": 12,
+      "matched_odds_count": 13,
       "sample_odds": {
         "1": 10.0,
-        "2": 16.0,
-        "3": 13.0,
-        "4": 8.8,
-        "5": 2.4
+        "2": 6.3,
+        "3": 22.0,
+        "4": 4.9,
+        "5": 4.8
+      }
+    },
+    {
+      "race_label": "第9場",
+      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-13/ST/9",
+      "redirected_completed": false,
+      "graphql_count": 10,
+      "matched_odds_count": 14,
+      "sample_odds": {
+        "1": 14.0,
+        "2": 13.0,
+        "3": 12.0,
+        "4": 14.0,
+        "5": 8.3
+      }
+    },
+    {
+      "race_label": "第10場",
+      "odds_url": "https://bet.hkjc.com/ch/racing/wp/2026-12-13/ST/10",
+      "redirected_completed": false,
+      "graphql_count": 10,
+      "matched_odds_count": 14,
+      "sample_odds": {
+        "1": 15.0,
+        "2": 26.0,
+        "3": 25.0,
+        "4": 6.9,
+        "5": 3.6
       }
     }
   ]
