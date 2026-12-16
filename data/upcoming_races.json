@@ -2,7 +2,7 @@
   "race_date": "2026/12/16",
   "course_code": "HV",
   "source_url": "https://racing.hkjc.com/zh-hk/local/information/racecard?raceDate=2026/12/16&Racecourse=HV&RaceNo=1",
-  "fetched_at_hkt": "2026-12-16T17:46:30.883117+08:00",
+  "fetched_at_hkt": "2026-12-16T18:36:05.109963+08:00",
   "races": [
     {
       "race_type": "local",
@@ -32,7 +32,7 @@
           "body_weight": 992,
           "bw_display": "992 (-14)",
           "bw_status": "體型偏瘦",
-          "win_odds": 35.0,
+          "win_odds": 31.0,
           "horse_index": 54.6
         },
         {
@@ -50,7 +50,7 @@
           "body_weight": 1221,
           "bw_display": "1221 (-1)",
           "bw_status": "身材魁梧",
-          "win_odds": 4.1,
+          "win_odds": 3.7,
           "horse_index": 64.8
         },
         {
@@ -68,7 +68,7 @@
           "body_weight": 1222,
           "bw_display": "1222 (-4)",
           "bw_status": "身材魁梧",
-          "win_odds": 14.0,
+          "win_odds": 15.0,
           "horse_index": 60.6
         },
         {
@@ -86,7 +86,7 @@
           "body_weight": 1233,
           "bw_display": "1233 (-13)",
           "bw_status": "身材魁梧",
-          "win_odds": 7.3,
+          "win_odds": 7.4,
           "horse_index": 58.6
         },
         {
@@ -122,7 +122,7 @@
           "body_weight": 1150,
           "bw_display": "1150 (+20)",
           "bw_status": "大幅波動",
-          "win_odds": 14.0,
+          "win_odds": 15.0,
           "horse_index": 55.4
         },
         {
@@ -140,7 +140,7 @@
           "body_weight": 1056,
           "bw_display": "1056 (+8)",
           "bw_status": "黃金標準",
-          "win_odds": 16.0,
+          "win_odds": 17.0,
           "horse_index": 61.0
         },
         {
@@ -176,7 +176,7 @@
           "body_weight": 1019,
           "bw_display": "1019 (+5)",
           "bw_status": "黃金標準",
-          "win_odds": 21.0,
+          "win_odds": 22.0,
           "horse_index": 65.3
         },
         {
@@ -194,7 +194,7 @@
           "body_weight": 1101,
           "bw_display": "1101 (-4)",
           "bw_status": "黃金標準",
-          "win_odds": 30.0,
+          "win_odds": 34.0,
           "horse_index": 57.9
         },
         {
@@ -212,7 +212,7 @@
           "body_weight": 1180,
           "bw_display": "1180 (+4)",
           "bw_status": "黃金標準",
-          "win_odds": 9.2,
+          "win_odds": 9.5,
           "horse_index": 63.1
         },
         {
@@ -230,7 +230,7 @@
           "body_weight": 1021,
           "bw_display": "1021 (+1)",
           "bw_status": "黃金標準",
-          "win_odds": 5.8,
+          "win_odds": 6.1,
           "horse_index": 65.7
         }
       ],
@@ -265,7 +265,7 @@
           "body_weight": 1150,
           "bw_display": "1150 (+6)",
           "bw_status": "黃金標準",
-          "win_odds": 7.0,
+          "win_odds": 7.2,
           "horse_index": 60.1
         },
         {
@@ -283,7 +283,7 @@
           "body_weight": 1061,
           "bw_display": "1061 (-4)",
           "bw_status": "黃金標準",
-          "win_odds": 12.0,
+          "win_odds": 13.0,
           "horse_index": 55.4
         },
         {
@@ -319,7 +319,7 @@
           "body_weight": 1133,
           "bw_display": "1133 (+8)",
           "bw_status": "黃金標準",
-          "win_odds": 6.3,
+          "win_odds": 6.1,
           "horse_index": 62.0
         },
         {
@@ -409,7 +409,7 @@
           "body_weight": 1230,
           "bw_display": "1230 (+7)",
           "bw_status": "身材魁梧",
-          "win_odds": 4.9,
+          "win_odds": 4.6,
           "horse_index": 61.6
         },
         {
@@ -445,7 +445,7 @@
           "body_weight": 1176,
           "bw_display": "1176 (-26)",
           "bw_status": "明顯減磅",
-          "win_odds": 7.7,
+          "win_odds": 7.6,
           "horse_index": 58.4
         },
         {
@@ -498,7 +498,7 @@
           "body_weight": 1102,
           "bw_display": "1102 (+9)",
           "bw_status": "黃金標準",
-          "win_odds": 7.8,
+          "win_odds": 7.6,
           "horse_index": 63.0
         },
         {
@@ -516,7 +516,7 @@
           "body_weight": 1169,
           "bw_display": "1169 (+4)",
           "bw_status": "黃金標準",
-          "win_odds": 9.3,
+          "win_odds": 9.1,
           "horse_index": 59.2
         },
         {
@@ -534,7 +534,7 @@
           "body_weight": 1080,
           "bw_display": "1080 (+21)",
           "bw_status": "大幅波動",
-          "win_odds": 10.0,
+          "win_odds": 11.0,
           "horse_index": 52.1
         },
         {
@@ -552,7 +552,7 @@
           "body_weight": 1114,
           "bw_display": "1114 (+3)",
           "bw_status": "黃金標準",
-          "win_odds": 2.8,
+          "win_odds": 2.7,
           "horse_index": 74.2
         },
         {
@@ -570,7 +570,7 @@
           "body_weight": 1058,
           "bw_display": "1058 (+19)",
           "bw_status": "黃金標準",
-          "win_odds": 42.0,
+          "win_odds": 44.0,
           "horse_index": 58.2
         },
         {
@@ -588,7 +588,7 @@
           "body_weight": 1063,
           "bw_display": "1063 (+11)",
           "bw_status": "黃金標準",
-          "win_odds": 31.0,
+          "win_odds": 33.0,
           "horse_index": 58.2
         },
         {
@@ -624,7 +624,7 @@
           "body_weight": 1039,
           "bw_display": "1039 (+15)",
           "bw_status": "黃金標準",
-          "win_odds": 8.8,
+          "win_odds": 8.6,
           "horse_index": 65.7
         },
         {
@@ -642,7 +642,7 @@
           "body_weight": 1174,
           "bw_display": "1174 (+11)",
           "bw_status": "黃金標準",
-          "win_odds": 29.0,
+          "win_odds": 31.0,
           "horse_index": 57.5
         },
         {
@@ -660,7 +660,7 @@
           "body_weight": 1060,
           "bw_display": "1060 (-5)",
           "bw_status": "黃金標準",
-          "win_odds": 35.0,
+          "win_odds": 36.0,
           "horse_index": 57.9
         },
         {
@@ -678,7 +678,7 @@
           "body_weight": 1085,
           "bw_display": "1085 (-15)",
           "bw_status": "黃金標準",
-          "win_odds": 13.0,
+          "win_odds": 14.0,
           "horse_index": 60.6
         },
         {
@@ -696,7 +696,7 @@
           "body_weight": 1155,
           "bw_display": "1155 (-5)",
           "bw_status": "黃金標準",
-          "win_odds": 7.0,
+          "win_odds": 7.1,
           "horse_index": 68.4
         }
       ],
@@ -731,7 +731,7 @@
           "body_weight": 1129,
           "bw_display": "1129 (+19)",
           "bw_status": "黃金標準",
-          "win_odds": 11.0,
+          "win_odds": 12.0,
           "horse_index": 66.0
         },
         {
@@ -749,7 +749,7 @@
           "body_weight": 1107,
           "bw_display": "1107 (-11)",
           "bw_status": "黃金標準",
-          "win_odds": 22.0,
+          "win_odds": 25.0,
           "horse_index": 58.9
         },
         {
@@ -767,7 +767,7 @@
           "body_weight": 1192,
           "bw_display": "1192 (+4)",
           "bw_status": "黃金標準",
-          "win_odds": 9.2,
+          "win_odds": 9.6,
           "horse_index": 72.9
         },
         {
@@ -785,7 +785,7 @@
           "body_weight": 1138,
           "bw_display": "1138 (-29)",
           "bw_status": "明顯減磅",
-          "win_odds": 3.4,
+          "win_odds": 3.6,
           "horse_index": 66.2
         },
         {
@@ -821,7 +821,7 @@
           "body_weight": 1156,
           "bw_display": "1156 (+12)",
           "bw_status": "黃金標準",
-          "win_odds": 33.0,
+          "win_odds": 30.0,
           "horse_index": 56.2
         },
         {
@@ -839,7 +839,7 @@
           "body_weight": 1089,
           "bw_display": "1089 (-3)",
           "bw_status": "黃金標準",
-          "win_odds": 10.0,
+          "win_odds": 6.5,
           "horse_index": 57.7
         },
         {
@@ -857,7 +857,7 @@
           "body_weight": 1187,
           "bw_display": "1187 (+1)",
           "bw_status": "黃金標準",
-          "win_odds": 15.0,
+          "win_odds": 16.0,
           "horse_index": 66.5
         },
         {
@@ -875,7 +875,7 @@
           "body_weight": 980,
           "bw_display": "980 (-1)",
           "bw_status": "體型偏瘦",
-          "win_odds": 11.0,
+          "win_odds": 12.0,
           "horse_index": 64.2
         },
         {
@@ -893,7 +893,7 @@
           "body_weight": 1115,
           "bw_display": "1115 (-3)",
           "bw_status": "黃金標準",
-          "win_odds": 9.7,
+          "win_odds": 10.0,
           "horse_index": 68.3
         },
         {
@@ -911,7 +911,7 @@
           "body_weight": 1161,
           "bw_display": "1161 (-14)",
           "bw_status": "黃金標準",
-          "win_odds": 7.0,
+          "win_odds": 7.3,
           "horse_index": 66.0
         },
         {
@@ -929,7 +929,7 @@
           "body_weight": 1085,
           "bw_display": "1085 (+1)",
           "bw_status": "黃金標準",
-          "win_odds": 9.1,
+          "win_odds": 9.2,
           "horse_index": 68.3
         }
       ],
@@ -964,7 +964,7 @@
           "body_weight": 1129,
           "bw_display": "1129 (+8)",
           "bw_status": "黃金標準",
-          "win_odds": 10.0,
+          "win_odds": null,
           "horse_index": 67.0
         },
         {
@@ -982,7 +982,7 @@
           "body_weight": 1143,
           "bw_display": "1143 (-5)",
           "bw_status": "黃金標準",
-          "win_odds": 6.6,
+          "win_odds": null,
           "horse_index": 60.3
         },
         {
@@ -1000,7 +1000,7 @@
           "body_weight": 1143,
           "bw_display": "1143 (+18)",
           "bw_status": "黃金標準",
-          "win_odds": 9.1,
+          "win_odds": null,
           "horse_index": 65.4
         },
         {
@@ -1018,7 +1018,7 @@
           "body_weight": 1066,
           "bw_display": "1066 (0)",
           "bw_status": "黃金標準",
-          "win_odds": 12.0,
+          "win_odds": null,
           "horse_index": 65.4
         },
         {
@@ -1036,7 +1036,7 @@
           "body_weight": 1210,
           "bw_display": "1210 (-11)",
           "bw_status": "黃金標準",
-          "win_odds": 10.0,
+          "win_odds": null,
           "horse_index": 58.4
         },
         {
@@ -1054,7 +1054,7 @@
           "body_weight": 1210,
           "bw_display": "1210 (-21)",
           "bw_status": "明顯減磅",
-          "win_odds": 15.0,
+          "win_odds": null,
           "horse_index": 62.1
         },
         {
@@ -1072,7 +1072,7 @@
           "body_weight": 1185,
           "bw_display": "1185 (+20)",
           "bw_status": "大幅波動",
-          "win_odds": 3.1,
+          "win_odds": null,
           "horse_index": 66.5
         },
         {
@@ -1090,7 +1090,7 @@
           "body_weight": 1015,
           "bw_display": "1015 (-18)",
           "bw_status": "體型偏瘦",
-          "win_odds": 26.0,
+          "win_odds": null,
           "horse_index": 56.9
         },
         {
@@ -1108,7 +1108,7 @@
           "body_weight": 1070,
           "bw_display": "1070 (+7)",
           "bw_status": "黃金標準",
-          "win_odds": 17.0,
+          "win_odds": null,
           "horse_index": 59.8
         },
         {
@@ -1126,7 +1126,7 @@
           "body_weight": 1052,
           "bw_display": "1052 (+6)",
           "bw_status": "黃金標準",
-          "win_odds": 34.0,
+          "win_odds": null,
           "horse_index": 60.7
         },
         {
@@ -1144,7 +1144,7 @@
           "body_weight": 1072,
           "bw_display": "1072 (+1)",
           "bw_status": "黃金標準",
-          "win_odds": 9.0,
+          "win_odds": null,
           "horse_index": 64.9
         },
         {
@@ -1162,7 +1162,7 @@
           "body_weight": 1189,
           "bw_display": "1189 (-4)",
           "bw_status": "黃金標準",
-          "win_odds": 16.0,
+          "win_odds": null,
           "horse_index": 57.9
         }
       ],
@@ -1215,7 +1215,7 @@
           "body_weight": 1177,
           "bw_display": "1177 (+8)",
           "bw_status": "黃金標準",
-          "win_odds": 14.0,
+          "win_odds": 16.0,
           "horse_index": 58.3
         },
         {
@@ -1233,7 +1233,7 @@
           "body_weight": 1119,
           "bw_display": "1119 (+23)",
           "bw_status": "大幅波動",
-          "win_odds": 15.0,
+          "win_odds": 16.0,
           "horse_index": 57.3
         },
         {
@@ -1251,7 +1251,7 @@
           "body_weight": 1061,
           "bw_display": "1061 (+14)",
           "bw_status": "黃金標準",
-          "win_odds": 29.0,
+          "win_odds": 32.0,
           "horse_index": 56.5
         },
         {
@@ -1269,7 +1269,7 @@
           "body_weight": 1180,
           "bw_display": "1180 (+6)",
           "bw_status": "黃金標準",
-          "win_odds": 5.9,
+          "win_odds": 6.2,
           "horse_index": 64.5
         },
         {
@@ -1287,7 +1287,7 @@
           "body_weight": 1171,
           "bw_display": "1171 (+7)",
           "bw_status": "黃金標準",
-          "win_odds": 5.8,
+          "win_odds": 6.0,
           "horse_index": 64.5
         },
         {
@@ -1305,7 +1305,7 @@
           "body_weight": 1101,
           "bw_display": "1101 (-14)",
           "bw_status": "黃金標準",
-          "win_odds": 41.0,
+          "win_odds": 30.0,
           "horse_index": 56.2
         },
         {
@@ -1323,7 +1323,7 @@
           "body_weight": 1173,
           "bw_display": "1173 (+0)",
           "bw_status": "黃金標準",
-          "win_odds": 7.8,
+          "win_odds": 8.5,
           "horse_index": 67.9
         },
         {
@@ -1341,7 +1341,7 @@
           "body_weight": 1022,
           "bw_display": "1022 (+12)",
           "bw_status": "黃金標準",
-          "win_odds": 11.0,
+          "win_odds": 13.0,
           "horse_index": 64.9
         },
         {
@@ -1359,7 +1359,7 @@
           "body_weight": 1143,
           "bw_display": "1143 (-1)",
           "bw_status": "黃金標準",
-          "win_odds": 3.3,
+          "win_odds": 3.0,
           "horse_index": 72.8
         },
         {
@@ -1377,7 +1377,7 @@
           "body_weight": 1153,
           "bw_display": "1153 (-3)",
           "bw_status": "黃金標準",
-          "win_odds": 22.0,
+          "win_odds": 24.0,
           "horse_index": 63.9
         },
         {
@@ -1395,7 +1395,7 @@
           "body_weight": 1167,
           "bw_display": "1167 (-17)",
           "bw_status": "黃金標準",
-          "win_odds": 36.0,
+          "win_odds": 28.0,
           "horse_index": 60.8
         }
       ],
@@ -1430,7 +1430,7 @@
           "body_weight": 1062,
           "bw_display": "1062 (+5)",
           "bw_status": "黃金標準",
-          "win_odds": 4.9,
+          "win_odds": 4.6,
           "horse_index": 72.1
         },
         {
@@ -1448,7 +1448,7 @@
           "body_weight": 1101,
           "bw_display": "1101 (+6)",
           "bw_status": "黃金標準",
-          "win_odds": 9.9,
+          "win_odds": 9.4,
           "horse_index": 71.1
         },
         {
@@ -1466,7 +1466,7 @@
           "body_weight": 1080,
           "bw_display": "1080 (-5)",
           "bw_status": "黃金標準",
-          "win_odds": 37.0,
+          "win_odds": 39.0,
           "horse_index": 68.2
         },
         {
@@ -1484,7 +1484,7 @@
           "body_weight": 1007,
           "bw_display": "1007 (+3)",
           "bw_status": "體型偏瘦",
-          "win_odds": 21.0,
+          "win_odds": 22.0,
           "horse_index": 60.6
         },
         {
@@ -1502,7 +1502,7 @@
           "body_weight": 1177,
           "bw_display": "1177 (+3)",
           "bw_status": "黃金標準",
-          "win_odds": 10.0,
+          "win_odds": 8.6,
           "horse_index": 61.4
         },
         {
@@ -1556,7 +1556,7 @@
           "body_weight": 1173,
           "bw_display": "1173 (+2)",
           "bw_status": "黃金標準",
-          "win_odds": 29.0,
+          "win_odds": 31.0,
           "horse_index": 58.2
         },
         {
@@ -1574,7 +1574,7 @@
           "body_weight": 1122,
           "bw_display": "1122 (-1)",
           "bw_status": "黃金標準",
-          "win_odds": 14.0,
+          "win_odds": 16.0,
           "horse_index": 64.2
         },
         {
@@ -1592,7 +1592,7 @@
           "body_weight": 1080,
           "bw_display": "1080 (-4)",
           "bw_status": "黃金標準",
-          "win_odds": 14.0,
+          "win_odds": 15.0,
           "horse_index": 64.9
         },
         {
@@ -1610,7 +1610,7 @@
           "body_weight": 1117,
           "bw_display": "1117 (+4)",
           "bw_status": "黃金標準",
-          "win_odds": 4.0,
+          "win_odds": 4.2,
           "horse_index": 74.6
         },
         {
@@ -1628,7 +1628,7 @@
           "body_weight": 1181,
           "bw_display": "1181 (+0)",
           "bw_status": "黃金標準",
-          "win_odds": 20.0,
+          "win_odds": 21.0,
           "horse_index": 68.6
         }
       ],
@@ -1663,7 +1663,7 @@
           "body_weight": 1089,
           "bw_display": "1089 (+3)",
           "bw_status": "黃金標準",
-          "win_odds": 16.0,
+          "win_odds": 17.0,
           "horse_index": 59.6
         },
         {
@@ -1699,7 +1699,7 @@
           "body_weight": 1168,
           "bw_display": "1168 (+5)",
           "bw_status": "黃金標準",
-          "win_odds": 7.3,
+          "win_odds": 6.5,
           "horse_index": 61.9
         },
         {
@@ -1735,7 +1735,7 @@
           "body_weight": 1167,
           "bw_display": "1167 (+18)",
           "bw_status": "黃金標準",
-          "win_odds": 6.4,
+          "win_odds": 6.2,
           "horse_index": 68.0
         },
         {
@@ -1753,7 +1753,7 @@
           "body_weight": 1077,
           "bw_display": "1077 (-11)",
           "bw_status": "黃金標準",
-          "win_odds": 8.3,
+          "win_odds": 8.7,
           "horse_index": 63.1
         },
         {
@@ -1807,7 +1807,7 @@
           "body_weight": 1081,
           "bw_display": "1081 (+4)",
           "bw_status": "黃金標準",
-          "win_odds": 34.0,
+          "win_odds": 35.0,
           "horse_index": 64.3
         },
         {
@@ -1825,7 +1825,7 @@
           "body_weight": 1154,
           "bw_display": "1154 (+0)",
           "bw_status": "黃金標準",
-          "win_odds": 11.0,
+          "win_odds": 12.0,
           "horse_index": 61.0
         },
         {
@@ -1843,7 +1843,7 @@
           "body_weight": 1198,
           "bw_display": "1198 (+2)",
           "bw_status": "黃金標準",
-          "win_odds": 6.5,
+          "win_odds": 6.6,
           "horse_index": 69.5
         },
         {
@@ -1861,7 +1861,7 @@
           "body_weight": 1184,
           "bw_display": "1184 (+1)",
           "bw_status": "黃金標準",
-          "win_odds": 27.0,
+          "win_odds": 29.0,
           "horse_index": 63.8
         }
       ],
@@ -1896,7 +1896,7 @@
           "body_weight": 1159,
           "bw_display": "1159 (+3)",
           "bw_status": "黃金標準",
-          "win_odds": 8.0,
+          "win_odds": 8.4,
           "horse_index": 72.4
         },
         {
@@ -1914,7 +1914,7 @@
           "body_weight": 1201,
           "bw_display": "1201 (-22)",
           "bw_status": "明顯減磅",
-          "win_odds": 6.5,
+          "win_odds": 4.5,
           "horse_index": 67.4
         },
         {
@@ -1932,7 +1932,7 @@
           "body_weight": 1123,
           "bw_display": "1123 (-7)",
           "bw_status": "黃金標準",
-          "win_odds": 17.0,
+          "win_odds": 18.0,
           "horse_index": 69.0
         },
         {
@@ -1950,7 +1950,7 @@
           "body_weight": 1156,
           "bw_display": "1156 (-10)",
           "bw_status": "黃金標準",
-          "win_odds": 12.0,
+          "win_odds": 13.0,
           "horse_index": 70.4
         },
         {
@@ -1968,7 +1968,7 @@
           "body_weight": 1217,
           "bw_display": "1217 (+15)",
           "bw_status": "黃金標準",
-          "win_odds": 9.8,
+          "win_odds": 10.0,
           "horse_index": 60.8
         },
         {
@@ -1986,7 +1986,7 @@
           "body_weight": 1014,
           "bw_display": "1014 (-9)",
           "bw_status": "體型偏瘦",
-          "win_odds": 32.0,
+          "win_odds": 36.0,
           "horse_index": 57.9
         },
         {
@@ -2004,7 +2004,7 @@
           "body_weight": 1159,
           "bw_display": "1159 (+7)",
           "bw_status": "黃金標準",
-          "win_odds": 2.8,
+          "win_odds": 3.0,
           "horse_index": 71.0
         },
         {
@@ -2022,7 +2022,7 @@
           "body_weight": 1108,
           "bw_display": "1108 (-4)",
           "bw_status": "黃金標準",
-          "win_odds": 6.5,
+          "win_odds": 7.0,
           "horse_index": 79.8
         },
         {
@@ -2040,7 +2040,7 @@
           "body_weight": 1232,
           "bw_display": "1232 (+11)",
           "bw_status": "身材魁梧",
-          "win_odds": 16.0,
+          "win_odds": 18.0,
           "horse_index": 65.2
         },
         {
@@ -2058,7 +2058,7 @@
           "body_weight": 1151,
           "bw_display": "1151 (+11)",
           "bw_status": "黃金標準",
-          "win_odds": 27.0,
+          "win_odds": 30.0,
           "horse_index": 63.9
         },
         {
@@ -2076,7 +2076,7 @@
           "body_weight": 1109,
           "bw_display": "1109 (+1)",
           "bw_status": "黃金標準",
-          "win_odds": 38.0,
+          "win_odds": 41.0,
           "horse_index": 59.6
         },
         {
@@ -2094,7 +2094,7 @@
           "body_weight": 1199,
           "bw_display": "1199 (+0)",
           "bw_status": "黃金標準",
-          "win_odds": 23.0,
+          "win_odds": 25.0,
           "horse_index": 62.1
         }
       ],
