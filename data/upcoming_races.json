@@ -2,7 +2,7 @@
   "race_date": "2027/01/01",
   "course_code": "ST",
   "source_url": "https://racing.hkjc.com/zh-hk/local/information/racecard?raceDate=2027/01/01&Racecourse=ST&RaceNo=1",
-  "fetched_at_hkt": "2026-12-30T10:35:27.440285+08:00",
+  "fetched_at_hkt": "2027-01-01T11:25:17.389796+08:00",
   "races": [
     {
       "race_type": "local",
@@ -29,11 +29,11 @@
           "trainer": "蔡約翰",
           "recent_runs": "2/3/1/8/5/10",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 67.2
+          "body_weight": 1155,
+          "bw_display": "1155 (-15)",
+          "bw_status": "黃金標準",
+          "win_odds": 3.5,
+          "horse_index": 68.7
         },
         {
           "no": 2,
@@ -47,11 +47,11 @@
           "trainer": "桂福特",
           "recent_runs": "10/1/11/8/7/5",
           "running_style": "領放",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 61.6
+          "body_weight": 1167,
+          "bw_display": "1167 (-21)",
+          "bw_status": "明顯減磅",
+          "win_odds": 28.0,
+          "horse_index": 59.6
         },
         {
           "no": 3,
@@ -65,11 +65,11 @@
           "trainer": "游達榮",
           "recent_runs": "12/5/6/13/10/10",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 54.6
+          "body_weight": 1105,
+          "bw_display": "1105 (-12)",
+          "bw_status": "黃金標準",
+          "win_odds": 16.0,
+          "horse_index": 56.1
         },
         {
           "no": 4,
@@ -83,11 +83,11 @@
           "trainer": "丁冠豪",
           "recent_runs": "14/12/10/11/12/6",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 54.4
+          "body_weight": 1088,
+          "bw_display": "1088 (+11)",
+          "bw_status": "黃金標準",
+          "win_odds": 29.0,
+          "horse_index": 55.9
         },
         {
           "no": 5,
@@ -101,11 +101,11 @@
           "trainer": "韋達",
           "recent_runs": "12/11/8/8/13/9",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 54.3
+          "body_weight": 1064,
+          "bw_display": "1064 (-6)",
+          "bw_status": "黃金標準",
+          "win_odds": 55.0,
+          "horse_index": 55.8
         },
         {
           "no": 6,
@@ -119,11 +119,11 @@
           "trainer": "巫偉傑",
           "recent_runs": "4/8/9/5/1/6",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 61.8
+          "body_weight": 1134,
+          "bw_display": "1134 (+1)",
+          "bw_status": "黃金標準",
+          "win_odds": 12.0,
+          "horse_index": 63.3
         },
         {
           "no": 7,
@@ -137,11 +137,11 @@
           "trainer": "鄭俊偉",
           "recent_runs": "12/13/12/11/12/13",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 50.0
+          "body_weight": 1153,
+          "bw_display": "1153 (+7)",
+          "bw_status": "黃金標準",
+          "win_odds": 58.0,
+          "horse_index": 51.5
         },
         {
           "no": 8,
@@ -155,11 +155,11 @@
           "trainer": "賀賢",
           "recent_runs": "3/9/4/6/11/5",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 62.8
+          "body_weight": 1115,
+          "bw_display": "1115 (+5)",
+          "bw_status": "黃金標準",
+          "win_odds": 5.6,
+          "horse_index": 64.3
         },
         {
           "no": 9,
@@ -173,11 +173,11 @@
           "trainer": "羅富全",
           "recent_runs": "9/11/11/8/14/11",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 59.0
+          "body_weight": 1176,
+          "bw_display": "1176 (+32)",
+          "bw_status": "大幅波動",
+          "win_odds": 37.0,
+          "horse_index": 57.0
         },
         {
           "no": 10,
@@ -191,11 +191,11 @@
           "trainer": "蘇偉賢",
           "recent_runs": "10/2/7/3/3/12",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 57.6
+          "body_weight": 1085,
+          "bw_display": "1085 (-16)",
+          "bw_status": "黃金標準",
+          "win_odds": 12.0,
+          "horse_index": 59.1
         },
         {
           "no": 11,
@@ -209,11 +209,11 @@
           "trainer": "黎昭昇",
           "recent_runs": "6/2/11/2/7/10",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 62.1
+          "body_weight": 1178,
+          "bw_display": "1178 (+16)",
+          "bw_status": "黃金標準",
+          "win_odds": 6.9,
+          "horse_index": 63.6
         },
         {
           "no": 12,
@@ -227,10 +227,10 @@
           "trainer": "徐雨石",
           "recent_runs": "10/14/7/8/7/5",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
+          "body_weight": 1270,
+          "bw_display": "1270 (+8)",
+          "bw_status": "身材魁梧",
+          "win_odds": 15.0,
           "horse_index": 52.5
         },
         {
@@ -245,11 +245,11 @@
           "trainer": "葉楚航",
           "recent_runs": "5/13/9/8/11/6",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 54.5
+          "body_weight": 1108,
+          "bw_display": "1108 (-2)",
+          "bw_status": "黃金標準",
+          "win_odds": 7.9,
+          "horse_index": 56.0
         },
         {
           "no": 14,
@@ -263,11 +263,11 @@
           "trainer": "告東尼",
           "recent_runs": "7/10/5/9/5/6",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 64.3
+          "body_weight": 1101,
+          "bw_display": "1101 (+2)",
+          "bw_status": "黃金標準",
+          "win_odds": 15.0,
+          "horse_index": 65.8
         }
       ],
       "schedule_order": 1,
@@ -298,11 +298,11 @@
           "trainer": "沈集成",
           "recent_runs": "2/1",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 71.3
+          "body_weight": 1186,
+          "bw_display": "1186 (+15)",
+          "bw_status": "黃金標準",
+          "win_odds": 3.0,
+          "horse_index": 72.8
         },
         {
           "no": 2,
@@ -316,11 +316,11 @@
           "trainer": "黎昭昇",
           "recent_runs": "10/12/9/14/10/8",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 56.4
+          "body_weight": 1068,
+          "bw_display": "1068 (+80)",
+          "bw_status": "大幅波動",
+          "win_odds": 67.0,
+          "horse_index": 54.4
         },
         {
           "no": 3,
@@ -334,11 +334,11 @@
           "trainer": "伍鵬志",
           "recent_runs": "N/A",
           "running_style": "領放",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 64.1
+          "body_weight": 1189,
+          "bw_display": "1189 (0)",
+          "bw_status": "黃金標準",
+          "win_odds": 14.0,
+          "horse_index": 65.6
         },
         {
           "no": 4,
@@ -352,11 +352,11 @@
           "trainer": "桂福特",
           "recent_runs": "11",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 55.1
+          "body_weight": 1123,
+          "bw_display": "1123 (-15)",
+          "bw_status": "黃金標準",
+          "win_odds": 85.0,
+          "horse_index": 56.6
         },
         {
           "no": 5,
@@ -370,11 +370,11 @@
           "trainer": "丁冠豪",
           "recent_runs": "N/A",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 62.6
+          "body_weight": 1152,
+          "bw_display": "1152 (0)",
+          "bw_status": "黃金標準",
+          "win_odds": 27.0,
+          "horse_index": 64.1
         },
         {
           "no": 6,
@@ -388,11 +388,11 @@
           "trainer": "賀賢",
           "recent_runs": "4/2/3",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 71.6
+          "body_weight": 1128,
+          "bw_display": "1128 (+16)",
+          "bw_status": "黃金標準",
+          "win_odds": 3.5,
+          "horse_index": 73.1
         },
         {
           "no": 7,
@@ -406,11 +406,11 @@
           "trainer": "方嘉柏",
           "recent_runs": "N/A",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 62.1
+          "body_weight": 1119,
+          "bw_display": "1119 (0)",
+          "bw_status": "黃金標準",
+          "win_odds": 38.0,
+          "horse_index": 63.6
         },
         {
           "no": 8,
@@ -424,11 +424,11 @@
           "trainer": "羅富全",
           "recent_runs": "N/A",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 57.6
+          "body_weight": 1128,
+          "bw_display": "1128 (0)",
+          "bw_status": "黃金標準",
+          "win_odds": 6.9,
+          "horse_index": 59.1
         },
         {
           "no": 9,
@@ -442,11 +442,11 @@
           "trainer": "文家良",
           "recent_runs": "N/A",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 58.6
+          "body_weight": 1150,
+          "bw_display": "1150 (0)",
+          "bw_status": "黃金標準",
+          "win_odds": 22.0,
+          "horse_index": 60.1
         },
         {
           "no": 10,
@@ -460,11 +460,11 @@
           "trainer": "蔡約翰",
           "recent_runs": "9/7/7/8/5/3",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 57.8
+          "body_weight": 1194,
+          "bw_display": "1194 (+14)",
+          "bw_status": "黃金標準",
+          "win_odds": 11.0,
+          "horse_index": 59.3
         },
         {
           "no": 11,
@@ -478,11 +478,11 @@
           "trainer": "鄭俊偉",
           "recent_runs": "13/13/10/10/11/4",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 59.9
+          "body_weight": 1172,
+          "bw_display": "1172 (+7)",
+          "bw_status": "黃金標準",
+          "win_odds": 34.0,
+          "horse_index": 61.4
         },
         {
           "no": 12,
@@ -496,11 +496,11 @@
           "trainer": "姚本輝",
           "recent_runs": "10/6/6/11/2/9",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 60.8
+          "body_weight": 1136,
+          "bw_display": "1136 (+2)",
+          "bw_status": "黃金標準",
+          "win_odds": 22.0,
+          "horse_index": 62.3
         },
         {
           "no": 13,
@@ -514,11 +514,11 @@
           "trainer": "大衛希斯",
           "recent_runs": "5/8/7",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 59.4
+          "body_weight": 1244,
+          "bw_display": "1244 (+49)",
+          "bw_status": "大幅波動",
+          "win_odds": 18.0,
+          "horse_index": 57.4
         },
         {
           "no": 14,
@@ -532,11 +532,11 @@
           "trainer": "告東尼",
           "recent_runs": "8/6/4/3/10/12",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 64.5
+          "body_weight": 1081,
+          "bw_display": "1081 (-3)",
+          "bw_status": "黃金標準",
+          "win_odds": 28.0,
+          "horse_index": 66.0
         }
       ],
       "schedule_order": 2,
@@ -567,10 +567,10 @@
           "trainer": "沈集成",
           "recent_runs": "1/1/1/1/2/5",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
+          "body_weight": 1229,
+          "bw_display": "1229 (+15)",
+          "bw_status": "身材魁梧",
+          "win_odds": 1.3,
           "horse_index": 85.1
         },
         {
@@ -585,11 +585,11 @@
           "trainer": "大衛希斯",
           "recent_runs": "12/7/7/5/7/4",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 62.9
+          "body_weight": 1131,
+          "bw_display": "1131 (+16)",
+          "bw_status": "黃金標準",
+          "win_odds": 18.0,
+          "horse_index": 64.4
         },
         {
           "no": 3,
@@ -603,11 +603,11 @@
           "trainer": "姚本輝",
           "recent_runs": "9/1/6/1/1/2",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 71.5
+          "body_weight": 1110,
+          "bw_display": "1110 (-5)",
+          "bw_status": "黃金標準",
+          "win_odds": 9.3,
+          "horse_index": 73.0
         },
         {
           "no": 4,
@@ -621,11 +621,11 @@
           "trainer": "巫偉傑",
           "recent_runs": "8/2/9/4/9/6",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 66.9
+          "body_weight": 1235,
+          "bw_display": "1235 (+24)",
+          "bw_status": "大幅波動",
+          "win_odds": 14.0,
+          "horse_index": 64.9
         },
         {
           "no": 5,
@@ -639,11 +639,11 @@
           "trainer": "呂健威",
           "recent_runs": "11/1/1/1/4/1",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 76.0
+          "body_weight": 1163,
+          "bw_display": "1163 (+4)",
+          "bw_status": "黃金標準",
+          "win_odds": 12.0,
+          "horse_index": 77.5
         },
         {
           "no": 6,
@@ -657,10 +657,10 @@
           "trainer": "蔡約翰",
           "recent_runs": "2/10/8/11/12/2",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
+          "body_weight": 1238,
+          "bw_display": "1238 (+9)",
+          "bw_status": "身材魁梧",
+          "win_odds": 18.0,
           "horse_index": 69.3
         },
         {
@@ -675,11 +675,11 @@
           "trainer": "蘇偉賢",
           "recent_runs": "4/3/5/6/8/3",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 69.8
+          "body_weight": 1172,
+          "bw_display": "1172 (+23)",
+          "bw_status": "大幅波動",
+          "win_odds": 11.0,
+          "horse_index": 67.8
         }
       ],
       "schedule_order": 3,
@@ -710,11 +710,11 @@
           "trainer": "賀賢",
           "recent_runs": "10/5/9/11/9/10",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 57.5
+          "body_weight": 1113,
+          "bw_display": "1113 (+10)",
+          "bw_status": "黃金標準",
+          "win_odds": 17.0,
+          "horse_index": 59.0
         },
         {
           "no": 2,
@@ -728,11 +728,11 @@
           "trainer": "文家良",
           "recent_runs": "10/11/8/1/2/5",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 56.1
+          "body_weight": 1157,
+          "bw_display": "1157 (-2)",
+          "bw_status": "黃金標準",
+          "win_odds": 20.0,
+          "horse_index": 57.6
         },
         {
           "no": 3,
@@ -746,11 +746,11 @@
           "trainer": "蔡約翰",
           "recent_runs": "10/1/5/2/7/13",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 64.0
+          "body_weight": 1045,
+          "bw_display": "1045 (+5)",
+          "bw_status": "黃金標準",
+          "win_odds": 8.7,
+          "horse_index": 65.5
         },
         {
           "no": 4,
@@ -764,11 +764,11 @@
           "trainer": "甘敏斯",
           "recent_runs": "5/6/4/6/6/8",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 61.3
+          "body_weight": 1150,
+          "bw_display": "1150 (-7)",
+          "bw_status": "黃金標準",
+          "win_odds": 4.2,
+          "horse_index": 62.8
         },
         {
           "no": 5,
@@ -782,11 +782,11 @@
           "trainer": "桂福特",
           "recent_runs": "9/13/9/10/6/12",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 55.6
+          "body_weight": 1112,
+          "bw_display": "1112 (+5)",
+          "bw_status": "黃金標準",
+          "win_odds": 42.0,
+          "horse_index": 57.1
         },
         {
           "no": 6,
@@ -800,11 +800,11 @@
           "trainer": "方嘉柏",
           "recent_runs": "14/10",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 57.0
+          "body_weight": 1195,
+          "bw_display": "1195 (+7)",
+          "bw_status": "黃金標準",
+          "win_odds": 69.0,
+          "horse_index": 58.5
         },
         {
           "no": 7,
@@ -818,11 +818,11 @@
           "trainer": "蘇偉賢",
           "recent_runs": "5/11/2/2/5/2",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 63.5
+          "body_weight": 1198,
+          "bw_display": "1198 (+11)",
+          "bw_status": "黃金標準",
+          "win_odds": 14.0,
+          "horse_index": 65.0
         },
         {
           "no": 8,
@@ -836,11 +836,11 @@
           "trainer": "葉楚航",
           "recent_runs": "10/14/14",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 54.2
+          "body_weight": 1197,
+          "bw_display": "1197 (+5)",
+          "bw_status": "黃金標準",
+          "win_odds": 71.0,
+          "horse_index": 55.7
         },
         {
           "no": 9,
@@ -854,11 +854,11 @@
           "trainer": "鄭俊偉",
           "recent_runs": "9/2/8/4/4/5",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 64.5
+          "body_weight": 1162,
+          "bw_display": "1162 (+10)",
+          "bw_status": "黃金標準",
+          "win_odds": 12.0,
+          "horse_index": 66.0
         },
         {
           "no": 10,
@@ -872,11 +872,11 @@
           "trainer": "姚本輝",
           "recent_runs": "10/2/1/1/2/7",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 69.8
+          "body_weight": 1127,
+          "bw_display": "1127 (+18)",
+          "bw_status": "黃金標準",
+          "win_odds": 7.0,
+          "horse_index": 71.3
         },
         {
           "no": 11,
@@ -890,11 +890,11 @@
           "trainer": "伍鵬志",
           "recent_runs": "3/4/6/7/8/6",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 67.2
+          "body_weight": 1118,
+          "bw_display": "1118 (+3)",
+          "bw_status": "黃金標準",
+          "win_odds": 8.9,
+          "horse_index": 68.8
         },
         {
           "no": 12,
@@ -908,11 +908,11 @@
           "trainer": "黎昭昇",
           "recent_runs": "2/12/9/11/12/9",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 63.8
+          "body_weight": 1179,
+          "bw_display": "1179 (+12)",
+          "bw_status": "黃金標準",
+          "win_odds": 6.8,
+          "horse_index": 65.2
         },
         {
           "no": 13,
@@ -926,11 +926,11 @@
           "trainer": "大衛希斯",
           "recent_runs": "6/4/7/10/6/2",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 65.7
+          "body_weight": 1074,
+          "bw_display": "1074 (+26)",
+          "bw_status": "大幅波動",
+          "win_odds": 10.0,
+          "horse_index": 63.7
         },
         {
           "no": 14,
@@ -944,11 +944,11 @@
           "trainer": "廖康銘",
           "recent_runs": "11/9/10/3/5/9",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 61.6
+          "body_weight": 1115,
+          "bw_display": "1115 (-1)",
+          "bw_status": "黃金標準",
+          "win_odds": 18.0,
+          "horse_index": 63.1
         }
       ],
       "schedule_order": 4,
@@ -979,11 +979,11 @@
           "trainer": "文家良",
           "recent_runs": "9/5/5/11",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 57.6
+          "body_weight": 1178,
+          "bw_display": "1178 (+3)",
+          "bw_status": "黃金標準",
+          "win_odds": 11.0,
+          "horse_index": 59.1
         },
         {
           "no": 2,
@@ -997,11 +997,11 @@
           "trainer": "姚本輝",
           "recent_runs": "4/4/1/4/3",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 64.1
+          "body_weight": 1083,
+          "bw_display": "1083 (+14)",
+          "bw_status": "黃金標準",
+          "win_odds": 5.2,
+          "horse_index": 65.6
         },
         {
           "no": 3,
@@ -1015,11 +1015,11 @@
           "trainer": "巫偉傑",
           "recent_runs": "11/8/10/1/14/5",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 60.0
+          "body_weight": 1183,
+          "bw_display": "1183 (+21)",
+          "bw_status": "大幅波動",
+          "win_odds": 30.0,
+          "horse_index": 58.0
         },
         {
           "no": 4,
@@ -1033,11 +1033,11 @@
           "trainer": "告東尼",
           "recent_runs": "10",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 59.9
+          "body_weight": 1132,
+          "bw_display": "1132 (+9)",
+          "bw_status": "黃金標準",
+          "win_odds": 37.0,
+          "horse_index": 61.4
         },
         {
           "no": 5,
@@ -1051,11 +1051,11 @@
           "trainer": "甘敏斯",
           "recent_runs": "N/A",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 61.4
+          "body_weight": 1162,
+          "bw_display": "1162 (0)",
+          "bw_status": "黃金標準",
+          "win_odds": 5.3,
+          "horse_index": 62.9
         },
         {
           "no": 6,
@@ -1069,11 +1069,11 @@
           "trainer": "蔡約翰",
           "recent_runs": "N/A",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 57.4
+          "body_weight": 1178,
+          "bw_display": "1178 (0)",
+          "bw_status": "黃金標準",
+          "win_odds": 6.4,
+          "horse_index": 58.9
         },
         {
           "no": 7,
@@ -1087,11 +1087,11 @@
           "trainer": "沈集成",
           "recent_runs": "N/A",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 60.4
+          "body_weight": 1071,
+          "bw_display": "1071 (0)",
+          "bw_status": "黃金標準",
+          "win_odds": 11.0,
+          "horse_index": 61.9
         },
         {
           "no": 8,
@@ -1105,11 +1105,11 @@
           "trainer": "羅富全",
           "recent_runs": "9/9/12/7/11/9",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 56.9
+          "body_weight": 1198,
+          "bw_display": "1198 (-6)",
+          "bw_status": "黃金標準",
+          "win_odds": 16.0,
+          "horse_index": 58.4
         },
         {
           "no": 9,
@@ -1123,11 +1123,11 @@
           "trainer": "葉楚航",
           "recent_runs": "12/10/10",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 57.2
+          "body_weight": 1056,
+          "bw_display": "1056 (+1)",
+          "bw_status": "黃金標準",
+          "win_odds": 31.0,
+          "horse_index": 58.7
         },
         {
           "no": 10,
@@ -1141,10 +1141,10 @@
           "trainer": "徐雨石",
           "recent_runs": "12/9/5",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
+          "body_weight": 858,
+          "bw_display": "858 (-16)",
+          "bw_status": "體型偏瘦",
+          "win_odds": 65.0,
           "horse_index": 54.0
         },
         {
@@ -1159,11 +1159,11 @@
           "trainer": "蘇偉賢",
           "recent_runs": "1/8/7/4/7/10",
           "running_style": "領放",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 68.3
+          "body_weight": 1068,
+          "bw_display": "1068 (+7)",
+          "bw_status": "黃金標準",
+          "win_odds": 24.0,
+          "horse_index": 69.8
         },
         {
           "no": 12,
@@ -1177,10 +1177,10 @@
           "trainer": "黎昭昇",
           "recent_runs": "2/5/12/13/5/7",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
+          "body_weight": 1304,
+          "bw_display": "1304 (-14)",
+          "bw_status": "身材魁梧",
+          "win_odds": 9.7,
           "horse_index": 64.1
         },
         {
@@ -1195,10 +1195,10 @@
           "trainer": "伍鵬志",
           "recent_runs": "10/9/6/11/7/8",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
+          "body_weight": 1220,
+          "bw_display": "1220 (-14)",
+          "bw_status": "身材魁梧",
+          "win_odds": 22.0,
           "horse_index": 58.5
         },
         {
@@ -1213,11 +1213,11 @@
           "trainer": "韋達",
           "recent_runs": "2/2/9/11/6/8",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 68.8
+          "body_weight": 1152,
+          "bw_display": "1152 (+2)",
+          "bw_status": "黃金標準",
+          "win_odds": 6.8,
+          "horse_index": 70.3
         }
       ],
       "schedule_order": 5,
@@ -1248,11 +1248,11 @@
           "trainer": "沈集成",
           "recent_runs": "11/11/9/7/3/11",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 59.7
+          "body_weight": 1104,
+          "bw_display": "1104 (+14)",
+          "bw_status": "黃金標準",
+          "win_odds": 30.0,
+          "horse_index": 61.2
         },
         {
           "no": 2,
@@ -1266,11 +1266,11 @@
           "trainer": "蔡約翰",
           "recent_runs": "4/9/7/4",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 63.4
+          "body_weight": 1121,
+          "bw_display": "1121 (-8)",
+          "bw_status": "黃金標準",
+          "win_odds": 4.4,
+          "horse_index": 64.9
         },
         {
           "no": 3,
@@ -1284,10 +1284,10 @@
           "trainer": "廖康銘",
           "recent_runs": "2/6/6/8/6/9",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
+          "body_weight": 1279,
+          "bw_display": "1279 (-14)",
+          "bw_status": "身材魁梧",
+          "win_odds": 7.3,
           "horse_index": 64.6
         },
         {
@@ -1302,11 +1302,11 @@
           "trainer": "游達榮",
           "recent_runs": "10/6/3/1/5/2",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 64.9
+          "body_weight": 1080,
+          "bw_display": "1080 (+12)",
+          "bw_status": "黃金標準",
+          "win_odds": 13.0,
+          "horse_index": 66.4
         },
         {
           "no": 5,
@@ -1320,11 +1320,11 @@
           "trainer": "葉楚航",
           "recent_runs": "N/A",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 62.8
+          "body_weight": 1090,
+          "bw_display": "1090 (+9)",
+          "bw_status": "黃金標準",
+          "win_odds": 11.0,
+          "horse_index": 64.3
         },
         {
           "no": 6,
@@ -1338,11 +1338,11 @@
           "trainer": "羅富全",
           "recent_runs": "4/6/1/11/12",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 63.3
+          "body_weight": 1159,
+          "bw_display": "1159 (+4)",
+          "bw_status": "黃金標準",
+          "win_odds": 6.5,
+          "horse_index": 64.8
         },
         {
           "no": 7,
@@ -1356,11 +1356,11 @@
           "trainer": "甘敏斯",
           "recent_runs": "13/14/9/7/9/5",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 55.0
+          "body_weight": 1088,
+          "bw_display": "1088 (+3)",
+          "bw_status": "黃金標準",
+          "win_odds": 37.0,
+          "horse_index": 56.5
         },
         {
           "no": 8,
@@ -1374,10 +1374,10 @@
           "trainer": "桂福特",
           "recent_runs": "N/A",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
+          "body_weight": 1233,
+          "bw_display": "1233 (0)",
+          "bw_status": "身材魁梧",
+          "win_odds": 47.0,
           "horse_index": 60.6
         },
         {
@@ -1392,11 +1392,11 @@
           "trainer": "文家良",
           "recent_runs": "14/14",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 55.5
+          "body_weight": 1104,
+          "bw_display": "1104 (+0)",
+          "bw_status": "黃金標準",
+          "win_odds": 64.0,
+          "horse_index": 57.0
         },
         {
           "no": 10,
@@ -1410,11 +1410,11 @@
           "trainer": "徐雨石",
           "recent_runs": "10/11/13",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 56.0
+          "body_weight": 1056,
+          "bw_display": "1056 (+0)",
+          "bw_status": "黃金標準",
+          "win_odds": 51.0,
+          "horse_index": 57.5
         },
         {
           "no": 11,
@@ -1428,11 +1428,11 @@
           "trainer": "告東尼",
           "recent_runs": "12/14/11/12/7/8",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 61.6
+          "body_weight": 1181,
+          "bw_display": "1181 (+14)",
+          "bw_status": "黃金標準",
+          "win_odds": 28.0,
+          "horse_index": 63.1
         },
         {
           "no": 12,
@@ -1446,11 +1446,11 @@
           "trainer": "韋達",
           "recent_runs": "8/7/4/6/1/1",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 59.1
+          "body_weight": 1196,
+          "bw_display": "1196 (-16)",
+          "bw_status": "黃金標準",
+          "win_odds": 21.0,
+          "horse_index": 60.6
         },
         {
           "no": 13,
@@ -1464,11 +1464,11 @@
           "trainer": "姚本輝",
           "recent_runs": "3/2/3/6/8/3",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 69.9
+          "body_weight": 1142,
+          "bw_display": "1142 (+1)",
+          "bw_status": "黃金標準",
+          "win_odds": 3.1,
+          "horse_index": 71.4
         },
         {
           "no": 14,
@@ -1482,11 +1482,11 @@
           "trainer": "蘇偉賢",
           "recent_runs": "11/11/8/11",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 54.5
+          "body_weight": 1114,
+          "bw_display": "1114 (-6)",
+          "bw_status": "黃金標準",
+          "win_odds": 47.0,
+          "horse_index": 56.0
         }
       ],
       "schedule_order": 6,
@@ -1517,11 +1517,11 @@
           "trainer": "鄭俊偉",
           "recent_runs": "4/12/1/3/9/10",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 62.2
+          "body_weight": 1039,
+          "bw_display": "1039 (+8)",
+          "bw_status": "黃金標準",
+          "win_odds": 15.0,
+          "horse_index": 63.8
         },
         {
           "no": 2,
@@ -1535,10 +1535,10 @@
           "trainer": "呂健威",
           "recent_runs": "13/2/3/13/12/12",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
+          "body_weight": 1247,
+          "bw_display": "1247 (+11)",
+          "bw_status": "身材魁梧",
+          "win_odds": 15.0,
           "horse_index": 63.8
         },
         {
@@ -1553,11 +1553,11 @@
           "trainer": "韋達",
           "recent_runs": "3/1/2/5/4/10",
           "running_style": "領放",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 69.9
+          "body_weight": 1173,
+          "bw_display": "1173 (+8)",
+          "bw_status": "黃金標準",
+          "win_odds": 4.5,
+          "horse_index": 71.4
         },
         {
           "no": 4,
@@ -1571,11 +1571,11 @@
           "trainer": "徐雨石",
           "recent_runs": "6/9/10/5/6/13",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 55.0
+          "body_weight": 1128,
+          "bw_display": "1128 (+1)",
+          "bw_status": "黃金標準",
+          "win_odds": 13.0,
+          "horse_index": 56.5
         },
         {
           "no": 5,
@@ -1589,11 +1589,11 @@
           "trainer": "伍鵬志",
           "recent_runs": "2/9/5/7/12/4",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 61.2
+          "body_weight": 1082,
+          "bw_display": "1082 (-3)",
+          "bw_status": "黃金標準",
+          "win_odds": 7.5,
+          "horse_index": 62.7
         },
         {
           "no": 6,
@@ -1607,11 +1607,11 @@
           "trainer": "甘敏斯",
           "recent_runs": "13/5/3/10/11/6",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 58.9
+          "body_weight": 1219,
+          "bw_display": "1219 (+21)",
+          "bw_status": "大幅波動",
+          "win_odds": 28.0,
+          "horse_index": 56.9
         },
         {
           "no": 7,
@@ -1625,10 +1625,10 @@
           "trainer": "羅富全",
           "recent_runs": "7",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
+          "body_weight": 1235,
+          "bw_display": "1235 (+6)",
+          "bw_status": "身材魁梧",
+          "win_odds": 17.0,
           "horse_index": 56.4
         },
         {
@@ -1643,11 +1643,11 @@
           "trainer": "廖康銘",
           "recent_runs": "7/3",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 65.4
+          "body_weight": 1159,
+          "bw_display": "1159 (-9)",
+          "bw_status": "黃金標準",
+          "win_odds": 12.0,
+          "horse_index": 66.9
         },
         {
           "no": 9,
@@ -1661,11 +1661,11 @@
           "trainer": "蘇偉賢",
           "recent_runs": "B/TT",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 59.0
+          "body_weight": 1073,
+          "bw_display": "1073 (+15)",
+          "bw_status": "黃金標準",
+          "win_odds": 50.0,
+          "horse_index": 60.5
         },
         {
           "no": 10,
@@ -1679,11 +1679,11 @@
           "trainer": "告東尼",
           "recent_runs": "12/11/13/10/11/11",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 60.0
+          "body_weight": 1075,
+          "bw_display": "1075 (+0)",
+          "bw_status": "黃金標準",
+          "win_odds": 61.0,
+          "horse_index": 61.5
         },
         {
           "no": 11,
@@ -1697,11 +1697,11 @@
           "trainer": "黎昭昇",
           "recent_runs": "11/2/7/6/2/8",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 65.0
+          "body_weight": 1155,
+          "bw_display": "1155 (-4)",
+          "bw_status": "黃金標準",
+          "win_odds": 9.7,
+          "horse_index": 66.5
         },
         {
           "no": 12,
@@ -1715,11 +1715,11 @@
           "trainer": "葉楚航",
           "recent_runs": "4/2/9/6/2/4",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 66.1
+          "body_weight": 1095,
+          "bw_display": "1095 (+11)",
+          "bw_status": "黃金標準",
+          "win_odds": 4.5,
+          "horse_index": 67.6
         },
         {
           "no": 13,
@@ -1733,11 +1733,11 @@
           "trainer": "桂福特",
           "recent_runs": "9/10/8/10/3/8",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 61.0
+          "body_weight": 1121,
+          "bw_display": "1121 (+1)",
+          "bw_status": "黃金標準",
+          "win_odds": 51.0,
+          "horse_index": 62.5
         },
         {
           "no": 14,
@@ -1751,11 +1751,11 @@
           "trainer": "姚本輝",
           "recent_runs": "6/5/8/11/8",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 63.4
+          "body_weight": 1140,
+          "bw_display": "1140 (-3)",
+          "bw_status": "黃金標準",
+          "win_odds": 10.0,
+          "horse_index": 64.9
         }
       ],
       "schedule_order": 7,
@@ -1786,11 +1786,11 @@
           "trainer": "廖康銘",
           "recent_runs": "3/3/3/5/1/6",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 71.7
+          "body_weight": 1087,
+          "bw_display": "1087 (-9)",
+          "bw_status": "黃金標準",
+          "win_odds": 6.6,
+          "horse_index": 73.2
         },
         {
           "no": 2,
@@ -1804,10 +1804,10 @@
           "trainer": "呂健威",
           "recent_runs": "7/2/7/10/10/5",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
+          "body_weight": 1225,
+          "bw_display": "1225 (-6)",
+          "bw_status": "身材魁梧",
+          "win_odds": 11.0,
           "horse_index": 67.4
         },
         {
@@ -1822,11 +1822,11 @@
           "trainer": "蔡約翰",
           "recent_runs": "11/4/1/4/1/1",
           "running_style": "領放",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 73.7
+          "body_weight": 1153,
+          "bw_display": "1153 (+16)",
+          "bw_status": "黃金標準",
+          "win_odds": 3.3,
+          "horse_index": 75.2
         },
         {
           "no": 4,
@@ -1840,11 +1840,11 @@
           "trainer": "大衛希斯",
           "recent_runs": "2/11/8/7/4/7",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 71.9
+          "body_weight": 1218,
+          "bw_display": "1218 (+7)",
+          "bw_status": "黃金標準",
+          "win_odds": 10.0,
+          "horse_index": 73.4
         },
         {
           "no": 5,
@@ -1858,11 +1858,11 @@
           "trainer": "告東尼",
           "recent_runs": "4/1/5/9/2/9",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 74.5
+          "body_weight": 1163,
+          "bw_display": "1163 (+6)",
+          "bw_status": "黃金標準",
+          "win_odds": 9.4,
+          "horse_index": 76.0
         },
         {
           "no": 6,
@@ -1876,11 +1876,11 @@
           "trainer": "伍鵬志",
           "recent_runs": "3/3/1/8/6/10",
           "running_style": "領放",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 76.1
+          "body_weight": 1201,
+          "bw_display": "1201 (-1)",
+          "bw_status": "黃金標準",
+          "win_odds": 10.0,
+          "horse_index": 77.6
         },
         {
           "no": 7,
@@ -1894,11 +1894,11 @@
           "trainer": "羅富全",
           "recent_runs": "1/3/2/2/1",
           "running_style": "領放",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 84.1
+          "body_weight": 1204,
+          "bw_display": "1204 (+6)",
+          "bw_status": "黃金標準",
+          "win_odds": 3.5,
+          "horse_index": 85.6
         },
         {
           "no": 8,
@@ -1912,11 +1912,11 @@
           "trainer": "伍鵬志",
           "recent_runs": "5/2/2/1/2/10",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 74.4
+          "body_weight": 1149,
+          "bw_display": "1149 (-2)",
+          "bw_status": "黃金標準",
+          "win_odds": 11.0,
+          "horse_index": 75.9
         }
       ],
       "schedule_order": 8,
@@ -1947,11 +1947,11 @@
           "trainer": "甘敏斯",
           "recent_runs": "2",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 69.4
+          "body_weight": 1036,
+          "bw_display": "1036 (+7)",
+          "bw_status": "黃金標準",
+          "win_odds": 3.8,
+          "horse_index": 70.9
         },
         {
           "no": 2,
@@ -1965,11 +1965,11 @@
           "trainer": "巫偉傑",
           "recent_runs": "4/2/1/1/8/1",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 70.4
+          "body_weight": 1096,
+          "bw_display": "1096 (+13)",
+          "bw_status": "黃金標準",
+          "win_odds": 6.1,
+          "horse_index": 71.9
         },
         {
           "no": 3,
@@ -1983,11 +1983,11 @@
           "trainer": "文家良",
           "recent_runs": "8/5/9/12/7/10",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 54.0
+          "body_weight": 1190,
+          "bw_display": "1190 (-5)",
+          "bw_status": "黃金標準",
+          "win_odds": 10.0,
+          "horse_index": 55.5
         },
         {
           "no": 4,
@@ -2001,11 +2001,11 @@
           "trainer": "賀賢",
           "recent_runs": "N/A",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 59.5
+          "body_weight": 1167,
+          "bw_display": "1167 (0)",
+          "bw_status": "黃金標準",
+          "win_odds": 33.0,
+          "horse_index": 61.0
         },
         {
           "no": 5,
@@ -2019,11 +2019,11 @@
           "trainer": "蘇偉賢",
           "recent_runs": "5/10/9/7/3/1",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 63.9
+          "body_weight": 1125,
+          "bw_display": "1125 (-7)",
+          "bw_status": "黃金標準",
+          "win_odds": 9.5,
+          "horse_index": 65.4
         },
         {
           "no": 6,
@@ -2037,11 +2037,11 @@
           "trainer": "呂健威",
           "recent_runs": "N/A",
           "running_style": "領放",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 68.3
+          "body_weight": 1178,
+          "bw_display": "1178 (0)",
+          "bw_status": "黃金標準",
+          "win_odds": 9.1,
+          "horse_index": 69.8
         },
         {
           "no": 7,
@@ -2055,11 +2055,11 @@
           "trainer": "韋達",
           "recent_runs": "11/5/6/10/3/9",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 59.9
+          "body_weight": 1067,
+          "bw_display": "1067 (-3)",
+          "bw_status": "黃金標準",
+          "win_odds": 34.0,
+          "horse_index": 61.4
         },
         {
           "no": 8,
@@ -2073,11 +2073,11 @@
           "trainer": "黎昭昇",
           "recent_runs": "11",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 53.8
+          "body_weight": 1070,
+          "bw_display": "1070 (+0)",
+          "bw_status": "黃金標準",
+          "win_odds": 65.0,
+          "horse_index": 55.3
         },
         {
           "no": 9,
@@ -2091,11 +2091,11 @@
           "trainer": "丁冠豪",
           "recent_runs": "12/12/8/12/7/12",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 58.6
+          "body_weight": 1103,
+          "bw_display": "1103 (+16)",
+          "bw_status": "黃金標準",
+          "win_odds": 22.0,
+          "horse_index": 60.1
         },
         {
           "no": 10,
@@ -2109,11 +2109,11 @@
           "trainer": "廖康銘",
           "recent_runs": "9/11/1/7/5/4",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 63.7
+          "body_weight": 1147,
+          "bw_display": "1147 (+5)",
+          "bw_status": "黃金標準",
+          "win_odds": 31.0,
+          "horse_index": 65.2
         },
         {
           "no": 11,
@@ -2127,11 +2127,11 @@
           "trainer": "羅富全",
           "recent_runs": "7",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 65.2
+          "body_weight": 1169,
+          "bw_display": "1169 (+24)",
+          "bw_status": "大幅波動",
+          "win_odds": 8.4,
+          "horse_index": 63.1
         },
         {
           "no": 12,
@@ -2145,11 +2145,11 @@
           "trainer": "大衛希斯",
           "recent_runs": "N/A",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 64.7
+          "body_weight": 1088,
+          "bw_display": "1088 (0)",
+          "bw_status": "黃金標準",
+          "win_odds": 11.0,
+          "horse_index": 66.2
         },
         {
           "no": 13,
@@ -2163,11 +2163,11 @@
           "trainer": "桂福特",
           "recent_runs": "13",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 60.1
+          "body_weight": 1173,
+          "bw_display": "1173 (+5)",
+          "bw_status": "黃金標準",
+          "win_odds": 45.0,
+          "horse_index": 61.6
         },
         {
           "no": 14,
@@ -2181,11 +2181,11 @@
           "trainer": "方嘉柏",
           "recent_runs": "N/A",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 64.8
+          "body_weight": 1147,
+          "bw_display": "1147 (0)",
+          "bw_status": "黃金標準",
+          "win_odds": 10.0,
+          "horse_index": 66.3
         }
       ],
       "schedule_order": 9,
@@ -2216,11 +2216,11 @@
           "trainer": "蔡約翰",
           "recent_runs": "9",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 60.9
+          "body_weight": 1143,
+          "bw_display": "1143 (+18)",
+          "bw_status": "黃金標準",
+          "win_odds": 5.1,
+          "horse_index": 62.4
         },
         {
           "no": 2,
@@ -2234,11 +2234,11 @@
           "trainer": "賀賢",
           "recent_runs": "1/2/5/7/4/2",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 71.5
+          "body_weight": 1102,
+          "bw_display": "1102 (-4)",
+          "bw_status": "黃金標準",
+          "win_odds": 4.7,
+          "horse_index": 73.0
         },
         {
           "no": 3,
@@ -2252,10 +2252,10 @@
           "trainer": "甘敏斯",
           "recent_runs": "11",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
+          "body_weight": 1004,
+          "bw_display": "1004 (+5)",
+          "bw_status": "體型偏瘦",
+          "win_odds": 44.0,
           "horse_index": 55.1
         },
         {
@@ -2270,11 +2270,11 @@
           "trainer": "大衛希斯",
           "recent_runs": "N/A",
           "running_style": "前置機動",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 66.0
+          "body_weight": 1144,
+          "bw_display": "1144 (0)",
+          "bw_status": "黃金標準",
+          "win_odds": 19.0,
+          "horse_index": 67.5
         },
         {
           "no": 5,
@@ -2288,11 +2288,11 @@
           "trainer": "蘇偉賢",
           "recent_runs": "8/9/1/5/14/8",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 61.5
+          "body_weight": 1125,
+          "bw_display": "1125 (-8)",
+          "bw_status": "黃金標準",
+          "win_odds": 22.0,
+          "horse_index": 63.0
         },
         {
           "no": 6,
@@ -2306,11 +2306,11 @@
           "trainer": "方嘉柏",
           "recent_runs": "9/8/8/9/1/8",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 60.3
+          "body_weight": 1042,
+          "bw_display": "1042 (+8)",
+          "bw_status": "黃金標準",
+          "win_odds": 13.0,
+          "horse_index": 61.8
         },
         {
           "no": 7,
@@ -2324,11 +2324,11 @@
           "trainer": "伍鵬志",
           "recent_runs": "12/7/1/1/11/2",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 67.2
+          "body_weight": 1199,
+          "bw_display": "1199 (+14)",
+          "bw_status": "黃金標準",
+          "win_odds": 6.8,
+          "horse_index": 68.7
         },
         {
           "no": 8,
@@ -2342,10 +2342,10 @@
           "trainer": "沈集成",
           "recent_runs": "8/9/11/9/2/1",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
+          "body_weight": 1014,
+          "bw_display": "1014 (+2)",
+          "bw_status": "體型偏瘦",
+          "win_odds": 33.0,
           "horse_index": 61.9
         },
         {
@@ -2360,11 +2360,11 @@
           "trainer": "姚本輝",
           "recent_runs": "7/1/14/7/14/12",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 62.9
+          "body_weight": 1179,
+          "bw_display": "1179 (+19)",
+          "bw_status": "黃金標準",
+          "win_odds": 15.0,
+          "horse_index": 64.4
         },
         {
           "no": 10,
@@ -2378,11 +2378,11 @@
           "trainer": "黎昭昇",
           "recent_runs": "9/1/9/7/5/12",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 67.2
+          "body_weight": 1218,
+          "bw_display": "1218 (-8)",
+          "bw_status": "黃金標準",
+          "win_odds": 23.0,
+          "horse_index": 68.8
         },
         {
           "no": 11,
@@ -2396,11 +2396,11 @@
           "trainer": "告東尼",
           "recent_runs": "11/14",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 63.1
+          "body_weight": 1130,
+          "bw_display": "1130 (+7)",
+          "bw_status": "黃金標準",
+          "win_odds": 43.0,
+          "horse_index": 64.6
         },
         {
           "no": 12,
@@ -2414,11 +2414,11 @@
           "trainer": "巫偉傑",
           "recent_runs": "3/7/12",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 63.9
+          "body_weight": 1158,
+          "bw_display": "1158 (+4)",
+          "bw_status": "黃金標準",
+          "win_odds": 4.3,
+          "horse_index": 65.4
         },
         {
           "no": 13,
@@ -2432,11 +2432,11 @@
           "trainer": "呂健威",
           "recent_runs": "N/A",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 64.3
+          "body_weight": 1180,
+          "bw_display": "1180 (0)",
+          "bw_status": "黃金標準",
+          "win_odds": 24.0,
+          "horse_index": 65.8
         },
         {
           "no": 14,
@@ -2450,11 +2450,11 @@
           "trainer": "桂福特",
           "recent_runs": "10/6/11",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 62.9
+          "body_weight": 1167,
+          "bw_display": "1167 (+8)",
+          "bw_status": "黃金標準",
+          "win_odds": 30.0,
+          "horse_index": 64.4
         }
       ],
       "schedule_order": 10,
@@ -2485,11 +2485,11 @@
           "trainer": "蔡約翰",
           "recent_runs": "5/2/6/2/2/2",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 67.8
+          "body_weight": 1133,
+          "bw_display": "1133 (+20)",
+          "bw_status": "大幅波動",
+          "win_odds": 4.8,
+          "horse_index": 65.8
         },
         {
           "no": 2,
@@ -2503,11 +2503,11 @@
           "trainer": "葉楚航",
           "recent_runs": "9",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 60.5
+          "body_weight": 1097,
+          "bw_display": "1097 (-7)",
+          "bw_status": "黃金標準",
+          "win_odds": 19.0,
+          "horse_index": 62.0
         },
         {
           "no": 3,
@@ -2521,11 +2521,11 @@
           "trainer": "姚本輝",
           "recent_runs": "5/8/1/5/1/2",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 68.3
+          "body_weight": 1119,
+          "bw_display": "1119 (-11)",
+          "bw_status": "黃金標準",
+          "win_odds": 5.4,
+          "horse_index": 69.8
         },
         {
           "no": 4,
@@ -2539,11 +2539,11 @@
           "trainer": "羅富全",
           "recent_runs": "4/10/7/6/7/3",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 66.0
+          "body_weight": 1157,
+          "bw_display": "1157 (+0)",
+          "bw_status": "黃金標準",
+          "win_odds": 13.0,
+          "horse_index": 67.5
         },
         {
           "no": 5,
@@ -2557,11 +2557,11 @@
           "trainer": "呂健威",
           "recent_runs": "6/1/7/6/4/3",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 65.6
+          "body_weight": 1057,
+          "bw_display": "1057 (+2)",
+          "bw_status": "黃金標準",
+          "win_odds": 20.0,
+          "horse_index": 67.1
         },
         {
           "no": 6,
@@ -2575,11 +2575,11 @@
           "trainer": "羅富全",
           "recent_runs": "4/4/13/8/2/7",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 66.0
+          "body_weight": 1119,
+          "bw_display": "1119 (+18)",
+          "bw_status": "黃金標準",
+          "win_odds": 11.0,
+          "horse_index": 67.5
         },
         {
           "no": 7,
@@ -2593,11 +2593,11 @@
           "trainer": "巫偉傑",
           "recent_runs": "7",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 56.1
+          "body_weight": 1090,
+          "bw_display": "1090 (-8)",
+          "bw_status": "黃金標準",
+          "win_odds": 41.0,
+          "horse_index": 57.6
         },
         {
           "no": 8,
@@ -2611,11 +2611,11 @@
           "trainer": "方嘉柏",
           "recent_runs": "2/2/12/4/5/1",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 75.5
+          "body_weight": 1117,
+          "bw_display": "1117 (-2)",
+          "bw_status": "黃金標準",
+          "win_odds": 8.1,
+          "horse_index": 77.0
         },
         {
           "no": 9,
@@ -2629,11 +2629,11 @@
           "trainer": "賀賢",
           "recent_runs": "8/8/2/13/1/7",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 62.5
+          "body_weight": 1087,
+          "bw_display": "1087 (+21)",
+          "bw_status": "大幅波動",
+          "win_odds": 20.0,
+          "horse_index": 60.5
         },
         {
           "no": 10,
@@ -2647,11 +2647,11 @@
           "trainer": "告東尼",
           "recent_runs": "14/6",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 63.2
+          "body_weight": 1106,
+          "bw_display": "1106 (+2)",
+          "bw_status": "黃金標準",
+          "win_odds": 31.0,
+          "horse_index": 64.7
         },
         {
           "no": 11,
@@ -2665,11 +2665,11 @@
           "trainer": "桂福特",
           "recent_runs": "12",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 60.6
+          "body_weight": 1134,
+          "bw_display": "1134 (+6)",
+          "bw_status": "黃金標準",
+          "win_odds": 36.0,
+          "horse_index": 62.1
         },
         {
           "no": 12,
@@ -2683,10 +2683,10 @@
           "trainer": "大衛希斯",
           "recent_runs": "10/1/2",
           "running_style": "居中順走",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
+          "body_weight": 1275,
+          "bw_display": "1275 (-13)",
+          "bw_status": "身材魁梧",
+          "win_odds": 12.0,
           "horse_index": 70.7
         },
         {
@@ -2701,11 +2701,11 @@
           "trainer": "伍鵬志",
           "recent_runs": "11/12",
           "running_style": "後上",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 58.1
+          "body_weight": 1092,
+          "bw_display": "1092 (+11)",
+          "bw_status": "黃金標準",
+          "win_odds": 56.0,
+          "horse_index": 59.6
         },
         {
           "no": 14,
@@ -2719,11 +2719,11 @@
           "trainer": "甘敏斯",
           "recent_runs": "2/1/4/1/3/7",
           "running_style": "領放",
-          "body_weight": "N/A",
-          "bw_display": "N/A",
-          "bw_status": "待公佈",
-          "win_odds": null,
-          "horse_index": 78.4
+          "body_weight": 1068,
+          "bw_display": "1068 (+6)",
+          "bw_status": "黃金標準",
+          "win_odds": 5.0,
+          "horse_index": 79.9
         }
       ],
       "schedule_order": 11,

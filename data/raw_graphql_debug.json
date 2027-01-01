@@ -1,6 +1,6 @@
 {
   "total_races": 11,
-  "elapsed_seconds": 47.79,
+  "elapsed_seconds": 49.64,
   "racecard_summary": [
     {
       "race_no": 1,
@@ -53,88 +53,154 @@
       "odds_url": "https://bet.hkjc.com/ch/racing/wp/2027-01-01/ST/1",
       "redirected_completed": false,
       "graphql_count": 10,
-      "matched_odds_count": 0,
-      "sample_odds": {}
+      "matched_odds_count": 14,
+      "sample_odds": {
+        "1": 3.5,
+        "2": 28.0,
+        "3": 16.0,
+        "4": 29.0,
+        "5": 55.0
+      }
     },
     {
       "race_label": "第2場",
       "odds_url": "https://bet.hkjc.com/ch/racing/wp/2027-01-01/ST/2",
       "redirected_completed": false,
       "graphql_count": 10,
-      "matched_odds_count": 0,
-      "sample_odds": {}
+      "matched_odds_count": 14,
+      "sample_odds": {
+        "1": 3.0,
+        "2": 67.0,
+        "3": 14.0,
+        "4": 85.0,
+        "5": 27.0
+      }
     },
     {
       "race_label": "第3場",
       "odds_url": "https://bet.hkjc.com/ch/racing/wp/2027-01-01/ST/3",
       "redirected_completed": false,
       "graphql_count": 10,
-      "matched_odds_count": 0,
-      "sample_odds": {}
+      "matched_odds_count": 7,
+      "sample_odds": {
+        "1": 1.3,
+        "2": 18.0,
+        "3": 9.3,
+        "4": 14.0,
+        "5": 12.0
+      }
     },
     {
       "race_label": "第4場",
       "odds_url": "https://bet.hkjc.com/ch/racing/wp/2027-01-01/ST/4",
       "redirected_completed": false,
       "graphql_count": 10,
-      "matched_odds_count": 0,
-      "sample_odds": {}
+      "matched_odds_count": 14,
+      "sample_odds": {
+        "1": 17.0,
+        "2": 20.0,
+        "3": 8.7,
+        "4": 4.2,
+        "5": 42.0
+      }
     },
     {
       "race_label": "第5場",
       "odds_url": "https://bet.hkjc.com/ch/racing/wp/2027-01-01/ST/5",
       "redirected_completed": false,
       "graphql_count": 10,
-      "matched_odds_count": 0,
-      "sample_odds": {}
+      "matched_odds_count": 14,
+      "sample_odds": {
+        "1": 11.0,
+        "2": 5.2,
+        "3": 30.0,
+        "4": 37.0,
+        "5": 5.3
+      }
     },
     {
       "race_label": "第6場",
       "odds_url": "https://bet.hkjc.com/ch/racing/wp/2027-01-01/ST/6",
       "redirected_completed": false,
-      "graphql_count": 10,
-      "matched_odds_count": 0,
-      "sample_odds": {}
+      "graphql_count": 9,
+      "matched_odds_count": 14,
+      "sample_odds": {
+        "1": 30.0,
+        "2": 4.4,
+        "3": 7.3,
+        "4": 13.0,
+        "5": 11.0
+      }
     },
     {
       "race_label": "第7場",
       "odds_url": "https://bet.hkjc.com/ch/racing/wp/2027-01-01/ST/7",
       "redirected_completed": false,
       "graphql_count": 10,
-      "matched_odds_count": 0,
-      "sample_odds": {}
+      "matched_odds_count": 14,
+      "sample_odds": {
+        "1": 15.0,
+        "2": 15.0,
+        "3": 4.5,
+        "4": 13.0,
+        "5": 7.5
+      }
     },
     {
       "race_label": "第8場",
       "odds_url": "https://bet.hkjc.com/ch/racing/wp/2027-01-01/ST/8",
       "redirected_completed": false,
       "graphql_count": 10,
-      "matched_odds_count": 0,
-      "sample_odds": {}
+      "matched_odds_count": 8,
+      "sample_odds": {
+        "1": 6.6,
+        "2": 11.0,
+        "3": 3.3,
+        "4": 10.0,
+        "5": 9.4
+      }
     },
     {
       "race_label": "第9場",
       "odds_url": "https://bet.hkjc.com/ch/racing/wp/2027-01-01/ST/9",
       "redirected_completed": false,
       "graphql_count": 10,
-      "matched_odds_count": 0,
-      "sample_odds": {}
+      "matched_odds_count": 14,
+      "sample_odds": {
+        "1": 3.8,
+        "2": 6.1,
+        "3": 10.0,
+        "4": 33.0,
+        "5": 9.5
+      }
     },
     {
       "race_label": "第10場",
       "odds_url": "https://bet.hkjc.com/ch/racing/wp/2027-01-01/ST/10",
       "redirected_completed": false,
       "graphql_count": 10,
-      "matched_odds_count": 0,
-      "sample_odds": {}
+      "matched_odds_count": 14,
+      "sample_odds": {
+        "1": 5.1,
+        "2": 4.7,
+        "3": 44.0,
+        "4": 19.0,
+        "5": 22.0
+      }
     },
     {
       "race_label": "第11場",
       "odds_url": "https://bet.hkjc.com/ch/racing/wp/2027-01-01/ST/11",
       "redirected_completed": false,
       "graphql_count": 10,
-      "matched_odds_count": 0,
-      "sample_odds": {}
+      "matched_odds_count": 14,
+      "sample_odds": {
+        "1": 4.8,
+        "2": 19.0,
+        "3": 5.4,
+        "4": 13.0,
+        "5": 20.0
+      }
     }
   ]
 }
